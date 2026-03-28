@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Projects – BOCRA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- ══ TOP BAR ══ -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline: +267 316 9810">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +267 316 9810
+        </a>
+       <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#" aria-label="Office hours: Monday to Friday 07:30 to 16:30">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          Mon–Fri: 07:30 – 16:30
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en">English</button>
+          <button aria-pressed="false" lang="tn">Setswana</button>
+        </div>
+        
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <a href="Home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA – Botswana Communications Regulatory Authority logo" class="responsive-img">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="Home.html">Home</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            About
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="About.html" role="menuitem">About BOCRA</a></li>
+            <li role="none"><a href="Board.html" role="menuitem">Board &amp; Management</a></li>
+            <li role="none"><a href="careers.html" role="menuitem">Careers</a></li>
+          </ul>
+        </div>
+
+        <a href="Projects.html" class="active" aria-current="page">Projects</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            Publications
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="documents.html" role="menuitem">Documents</a></li>
+           
+            <li role="none"><a href="telcostats.html" role="menuitem">Telecomms Statistics</a></li>
+          </ul>
+        </div>
+
+        <a href="contact.html">Contact Us</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            BOCRA Tools
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+            <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem">QOS Monitoring</a></li>
+          </ul>
+        </div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta">Customer Portal</a>
+      </nav>
+
+      <button class="hamburger" id="mobileMenuBtn"
+              aria-expanded="false"
+              aria-controls="mobileNav"
+              aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="Home.html">Home</a>
+
+  <div class="mobile-nav-item">
+    <button class="mobile-nav-parent" aria-expanded="false">
+      About
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9"/>
+      </svg>
+    </button>
+    <ul class="mobile-nav-dropdown">
+      <li><a href="About.html">About BOCRA</a></li>
+      <li><a href="Board.html">Board &amp; Management</a></li>
+      <li><a href="">Careers</a></li>
+    </ul>
+  </div>
+
+  <a href="Projects.html">Projects</a>
+  <a href="#">Documents</a>
+  <a href="#">Complaints</a>
+
+  <a href="contact.html">Contact Us</a>
+  <a href="#">License Verification</a>
+  <a href="#">Type Approval</a>
+</nav>
+
+<!-- ══ NOTIFICATION BANNER ══ -->
+<div class="notif-banner" role="alert" aria-live="polite" id="notifBanner">
+  <div class="container">
+    <div class="notif-inner">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+      <span>
+        <strong>Public Consultation:</strong> Draft Electronic Communications Policy 2026 — Comment period closes 31 May 2026.
+        <a href="#">Submit your response »</a>
+      </span>
+      <button class="notif-close" aria-label="Dismiss notification" data-dismiss="notifBanner">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE HERO BANNER ══ -->
+<main id="main">
+<section class="page-hero" aria-labelledby="pageHeroHeading">
+  <div class="hero-flag" aria-hidden="true"></div>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="Home.html">Home</a></li>
+        <li class="breadcrumb-sep" aria-hidden="true">/</li>
+        <li aria-current="page">Projects</li>
+      </ol>
+    </nav>
+    <h1 id="pageHeroHeading">Projects</h1>
+    <p>Regulatory and infrastructure initiatives shaping Botswana's communications landscape.</p>
+  </div>
+</section>
+
+<!-- ══ PROJECTS CONTENT ══ -->
+<section class="projects-layout" aria-label="Projects content">
+  <div class="container">
+    <div class="projects-content-grid">
+
+      <!-- ── Main Content ── -->
+      <div class="projects-main" role="main">
+
+        <!-- Country Code Top Level Domain -->
+        <article class="project-article" id="cctld" aria-labelledby="cctldHeading">
+          <h2 class="project-article-title" id="cctldHeading">Country Code Top Level Domain</h2>
+
+          <p>The Government of Botswana through the then Ministry of Communications Science and Technology (MCST) has mandated the BOCRA to perform the regulatory and administrative functions for the registration of the .bw domain name. The Ministry further mandated that:</p>
+
+          <ul class="project-list">
+            <li>the ISPs should be allowed to perform the retail functions by registering and selling the .bw domain name;</li>
+            <li>a Technical Advisory Committee should be appointed by the BOCRA with the representatives from the all key stakeholders. i.e. ISPs, PTOs etc to guide the operations the .bw domain registry; and</li>
+            <li>in the long term the responsibility for the dot.bw domain management would be delegated to the proposed industry regulator through legislation.</li>
+          </ul>
+
+          <p>Following the mandate from the then MCST, the Technical Advisory Committee (TAC) composed of all key industry stakeholders was formed and inaugurated on the 28 April 2010. Nine stakeholders sit as members of TAC and these are: BOCRA, BOCCIM, BITS, Mascom wireless, Orange Botswana, BTC, DIT, BISPA and UB. The role of TAC includes among others;</p>
+
+          <ul class="project-list">
+            <li>to identify the needs, concerns and interest of internet community;</li>
+            <li>to promote the objectives of a fair level playing field and provide regular reports and updates to stakeholders,</li>
+            <li>to give specialist advice where appropriate and to consider and recommend strategies for the continuation and development of the ccTLD; and</li>
+            <li>to represent the country in regional and international meetings concerning ccTLD as and when required.</li>
+          </ul>
+
+          <p>As part of the TAC composition requirements from the BOCRA, a chairperson and the vice-chairperson were chosen among the members to facilitate the meetings of the TAC. In line with promoting team effectiveness, the TAC decides to establish two sub-committees to work on policy formulation and public awareness strategy. The two sub-committees, namely Policy Sub-Committee (BTC, Law Society, BTA, BISPA and DIT as members) and Public Awareness Sub-Committee (BITS, DIT, UB and BOCRA as members) meet at different times to that of the TAC meeting to work on their objectives.</p>
+
+          <a href="#" class="project-action-link">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+            </svg>
+            Find the TAC Action plan here.
+          </a>
+        </article>
+
+        <!-- Infrastructure Sharing -->
+        <article class="project-article" id="infra-sharing" aria-labelledby="infraHeading">
+          <h2 class="project-article-title" id="infraHeading">Infrastructure Sharing</h2>
+
+          <p>The growth of telecommunications services especially mobile telephony, since 1996 has led to the worldwide proliferation of telecommunications infrastructure across towns, cities and the countryside. This proliferation has led to negative visual impacts on the cityscape and landscape as they have no respect to important aesthetic/scenic views and amenity of both the built and natural environments.</p>
+
+          <p>In view thereof, the BOCRA in collaboration with the Department of Environmental Affairs and the public telecommunications operators has established guidelines to facilitate the sharing of all the passive elements of the communications infrastructure among operators.</p>
+
+          <h3 class="project-sub-heading" id="objectivesHeading">Objectives Of The Guidelines</h3>
+
+          <p>The Primary object of these Guidelines is to establish a framework within which communications operators can negotiate and conclude sharing arrangements for passive infrastructure, and for that purpose, specifically to:</p>
+
+          <ul class="project-list">
+            <li>Ensure that the incidence of unnecessary duplication of passive infrastructure is minimised or completely avoided;</li>
+            <li>Protect the environment by reducing the proliferation of infrastructure and facilities installations or deployment;</li>
+            <li>Promote fair competition through equal access being granted to the Passive infrastructure of operators, where applicable on mutually agreed terms;</li>
+            <li>Minimise operators' expenditure on supporting infrastructures and to free more funds for investment in core network equipment, innovative and affordable services; and</li>
+            <li>Encourage the operators to take public health and safety and the environment into account when constructing and or deploying infrastructure.</li>
+          </ul>
+        </article>
+
+        <!-- Digital Switchover Process -->
+        <article class="project-article" id="digital-switchover" aria-labelledby="digitalHeading">
+          <h2 class="project-article-title" id="digitalHeading">Digital Switchover Process</h2>
+
+          <p>The International Telecommunication Union (ITU) convened a Regional Radiocommunications Conference (RRC 06) to plan for Digital broadcasting on frequency bands VHF (bands III 174-230 MHz), and UHF (band IV and V 470-862 MHz) for the ITU Region 1 in 2006. The RRC 06 agreed that at least by 2015 all the countries in the African &amp; European Region should have completed the digital switchover.</p>
+
+          <p>In Botswana, a Reference Group was established on 07 February 2008 to kick start the digital switchover/migration process.</p>
+
+          <p>For more information visit <a href="http://www.godigital.org.bw/" class="project-inline-link" rel="noopener noreferrer" target="_blank">http://www.godigital.org.bw/</a>.</p>
+        </article>
+
+      </div><!-- /.projects-main -->
+
+    </div><!-- /.projects-content-grid -->
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location — Plot 50671, Fairgrounds, Gaborone"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin">
+            </iframe>
+          </div>
+          <p>Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="BOCRA on Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on X / Twitter" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" fill="none"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on LinkedIn" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on YouTube" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="#">About BOCRA</a>
+          <a href="#">Board &amp; Management</a>
+          <a href="#">Mandate</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Regulation</h4>
+          <a href="#">Licensing</a>
+          <a href="#">Spectrum</a>
+          <a href="#">Type Approval</a>
+          <a href="#">Broadcasting</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Publications</a>
+          <a href="#">Consultations</a>
+          <a href="#">Legislation</a>
+          <a href="#">Tenders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text">
+        &copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- AI Chatbot Widget -->
+<div class="chatbot-bubble" id="chatBubble" role="status" aria-live="polite">
+  <strong class="chatbot-title">👋 BOCRA Assistant</strong>
+  How can I help you today? Ask about licences, complaints, or any BOCRA service.
+</div>
+<button class="chatbot-btn" id="chatBtn" aria-label="Open BOCRA AI Assistant" aria-expanded="false">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</button>
+
+<script src="main.js" defer></script>
+</body>
+</html>

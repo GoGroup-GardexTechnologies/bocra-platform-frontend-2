@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Careers – BOCRA | Botswana Communications Regulatory Authority</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- == TOP BAR == -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline: +267 316 9810">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +267 316 9810
+        </a>
+        <a href="#" aria-label="Email BOCRA">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#" aria-label="Office hours: Monday to Friday 07:30 to 16:30">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          Mon-Fri: 07:30 - 16:30
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en" data-lang="en">English</button>
+          <button aria-pressed="false" lang="tn" data-lang="tn">Setswana</button>
+        </div>
+
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- == HEADER == -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <a href="home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA logo" class="responsive-img">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="home.html" data-i18n="nav_home">Home</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_about">About</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="About.html" role="menuitem" data-i18n="nav_about_bocra">About BOCRA</a></li>
+            <li role="none"><a href="Board.html" role="menuitem" data-i18n="nav_board">Board &amp; Management</a></li>
+            <li role="none"><a href="careers.html" role="menuitem" class="active" aria-current="page" data-i18n="nav_careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <a href="Projects.html" data-i18n="nav_projects">Projects</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_publications">Publications</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="documents.html" role="menuitem" data-i18n="nav_documents">Documents</a></li>
+            <li role="none"><a href="telcostats.html" role="menuitem" data-i18n="nav_telecomms_stats">Telecomms Statistics</a></li>
+          </ul>
+        </div>
+
+        <a href="contact.html" data-i18n="nav_contact">Contact Us</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_tools">BOCRA Tools</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+            <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem" data-i18n="nav_qos">QOS Monitoring</a></li>
+          </ul>
+        </div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta" data-i18n="nav_customer_portal">Customer Portal</a>
+      </nav>
+
+      <button class="hamburger" id="mobileMenuBtn"
+              aria-expanded="false"
+              aria-controls="mobileNav"
+              aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+    <a href="home.html" class="mobile-nav-link" data-i18n="nav_home">Home</a>
+
+    <div class="mobile-nav-item">
+      <button class="mobile-nav-parent" aria-expanded="false">
+        <span data-i18n="nav_about">About</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"/>
+        </svg>
+      </button>
+      <ul class="mobile-nav-dropdown">
+        <li><a href="About.html" data-i18n="nav_about_bocra">About BOCRA</a></li>
+        <li><a href="Board.html" data-i18n="nav_board">Board &amp; Management</a></li>
+        <li><a href="careers.html" data-i18n="nav_careers">Careers</a></li>
+      </ul>
+    </div>
+
+    <a href="Projects.html" class="mobile-nav-link" data-i18n="nav_projects">Projects</a>
+    <a href="contact.html" class="mobile-nav-link" data-i18n="nav_contact">Contact Us</a>
+    <a href="https://portal.bocrahackathon.site/login" class="mobile-nav-link nav-cta" data-i18n="nav_customer_portal">Customer Portal</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <!-- == PAGE HERO == -->
+  <section class="page-hero" aria-labelledby="careersHeroHeading">
+    <div class="hero-flag" aria-hidden="true"></div>
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="home.html">Home</a></li>
+          <li aria-hidden="true" class="breadcrumb-sep">›</li>
+          <li><a href="About.html">About</a></li>
+          <li aria-hidden="true" class="breadcrumb-sep">›</li>
+          <li aria-current="page">Careers</li>
+        </ol>
+      </nav>
+      <h1 id="careersHeroHeading">Careers at <em>BOCRA</em></h1>
+      <p>Join a team of talented professionals shaping the future of communications regulation in Botswana. We invest in our people so our people can shape a connected nation.</p>
+    </div>
+  </section>
+
+  <!-- == INTRO + STATS == -->
+  <section class="careers-intro-section" aria-label="About working at BOCRA">
+    <div class="container">
+      <div class="careers-intro-grid">
+
+        <div class="careers-intro-text">
+          <span class="careers-section-label">Who We Are</span>
+          <h2 class="careers-section-title">Life at BOCRA</h2>
+          <p>The Botswana Communications Regulatory Authority (BOCRA) is the regulator of the Botswana communications sector, with responsibilities over telecommunications, broadcasting, postal and radio communication services.</p>
+          <p>Technology is fast changing every aspect of our economy and BOCRA is at the heart of keeping pace with these changes. This is an exciting time to be part of this fast-moving sector. Come and find out more about working at BOCRA.</p>
+          <p>BOCRA is an organisation in which talented people work together, thrive and develop. We are committed to investing and supporting our colleagues.</p>
+        </div>
+
+        <div class="careers-stats-panel" aria-label="Key facts about BOCRA">
+          <div class="careers-stat-item">
+            <span class="careers-stat-number">200+</span>
+            <span class="careers-stat-label">Employees Nationwide</span>
+          </div>
+          <div class="careers-stat-item">
+            <span class="careers-stat-number">25</span>
+            <span class="careers-stat-label">Days Annual Leave</span>
+          </div>
+          <div class="careers-stat-item">
+            <span class="careers-stat-number">4</span>
+            <span class="careers-stat-label">Regulated Sectors</span>
+          </div>
+          <div class="careers-stat-item">
+            <span class="careers-stat-number">100%</span>
+            <span class="careers-stat-label">Professional Development</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- == BENEFITS == -->
+  <section class="careers-benefits-section" aria-labelledby="benefitsHeading">
+    <div class="container">
+      <div class="careers-benefits-header">
+        <span class="careers-section-label">Why Join Us</span>
+        <h2 id="benefitsHeading" class="careers-section-title">What We Can Offer You</h2>
+        <p class="careers-section-sub">We believe that the reward package at BOCRA is based on much more than just salary. Our aim is to empower colleagues to undertake interesting and important work.</p>
+      </div>
+      <div class="careers-benefits-grid">
+
+        <div class="careers-benefit-card">
+          <div class="careers-benefit-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <h3>Professional Development</h3>
+          <p>We take professional development very seriously. Access internal training courses, external courses, sponsorships for academic qualifications, and memberships of professional bodies.</p>
+        </div>
+
+        <div class="careers-benefit-card">
+          <div class="careers-benefit-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Health &amp; Wellbeing</h3>
+          <p>Comprehensive private medical insurance for you and your dependants, life assurance cover, and an employee assistance programme to support your wellbeing.</p>
+        </div>
+
+        <div class="careers-benefit-card">
+          <div class="careers-benefit-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+            </svg>
+          </div>
+          <h3>Pension &amp; Financial</h3>
+          <p>Generous pension allowance contributions, financial planning support, and a flexible benefits package designed to suit individual needs and life circumstances.</p>
+        </div>
+
+        <div class="careers-benefit-card">
+          <div class="careers-benefit-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3>25 Days Holiday</h3>
+          <p>Start with 25 days of annual leave plus public holidays, with the option to purchase additional annual leave through our flexible benefits scheme.</p>
+        </div>
+
+        <div class="careers-benefit-card">
+          <div class="careers-benefit-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3>Flexible Working</h3>
+          <p>We support flexible working arrangements to help colleagues balance their professional responsibilities with personal commitments and achieve their full potential.</p>
+        </div>
+
+        <div class="careers-benefit-card">
+          <div class="careers-benefit-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>Inclusive Culture</h3>
+          <p>A diverse and inclusive workplace where every colleague is valued, respected and empowered. We celebrate differences and foster a culture of belonging.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- == VACANCIES == -->
+  <section class="careers-vacancies-section" aria-labelledby="vacanciesHeading">
+    <div class="container">
+
+      <div class="careers-vacancies-header">
+        <div>
+          <span class="careers-section-label">Open Positions</span>
+          <h2 id="vacanciesHeading" class="careers-section-title">Current Vacancies</h2>
+          <p class="careers-section-sub">Explore our current openings and take the next step in your career. All positions are based at our Gaborone headquarters unless otherwise noted.</p>
+        </div>
+        <div class="careers-filter-row" role="group" aria-label="Filter vacancies by department">
+          <button class="careers-filter-btn active" data-filter="all">All Departments</button>
+          <button class="careers-filter-btn" data-filter="technical">Technical</button>
+          <button class="careers-filter-btn" data-filter="legal">Legal &amp; Policy</button>
+          <button class="careers-filter-btn" data-filter="corporate">Corporate</button>
+          <button class="careers-filter-btn" data-filter="consumer">Consumer Affairs</button>
+        </div>
+      </div>
+
+      <div class="careers-vacancies-list" id="vacanciesList" aria-live="polite">
+
+        <!-- Vacancy 1 -->
+        <article class="vacancy-card" data-department="technical" aria-labelledby="vac1-title">
+          <div class="vacancy-card-header">
+            <div class="vacancy-meta">
+              <span class="vacancy-tag vacancy-tag--technical">Technical</span>
+              <span class="vacancy-tag vacancy-tag--type">Full-time</span>
+            </div>
+            <span class="vacancy-closing">Closes: 30 April 2026</span>
+          </div>
+          <h3 id="vac1-title" class="vacancy-title">Senior Spectrum Engineer</h3>
+          <p class="vacancy-summary">Lead spectrum planning, assignment and monitoring activities across Botswana's radio frequency bands. You will work closely with regional and international bodies including SADC and ITU to ensure efficient and interference-free spectrum use.</p>
+          <div class="vacancy-details">
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Gaborone, Botswana
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Grade D5 – D7
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+              BSc Electrical Engineering or equivalent
+            </span>
+          </div>
+          <div class="vacancy-card-footer">
+            <button class="btn-vacancy-apply" data-vacancy-id="1" data-vacancy-title="Senior Spectrum Engineer" aria-label="Apply now for Senior Spectrum Engineer">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-vacancy-details" aria-expanded="false" aria-controls="vac1-desc">View Full Details</button>
+          </div>
+          <div class="vacancy-full-desc" id="vac1-desc" hidden>
+            <h4>Key Responsibilities</h4>
+            <ul>
+              <li>Manage the national frequency allocation table and licence database</li>
+              <li>Conduct field measurements and interference resolution</li>
+              <li>Represent BOCRA at SADC, AU and ITU spectrum forums</li>
+              <li>Review and evaluate frequency assignment applications</li>
+              <li>Produce spectrum monitoring reports and policy recommendations</li>
+            </ul>
+            <h4>Requirements</h4>
+            <ul>
+              <li>Minimum 5 years' experience in telecommunications or spectrum management</li>
+              <li>Proficiency with spectrum monitoring equipment and software</li>
+              <li>Knowledge of ITU Radio Regulations</li>
+              <li>Valid Botswana driver's licence</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Vacancy 2 -->
+        <article class="vacancy-card" data-department="legal" aria-labelledby="vac2-title">
+          <div class="vacancy-card-header">
+            <div class="vacancy-meta">
+              <span class="vacancy-tag vacancy-tag--legal">Legal &amp; Policy</span>
+              <span class="vacancy-tag vacancy-tag--type">Full-time</span>
+            </div>
+            <span class="vacancy-closing">Closes: 15 April 2026</span>
+          </div>
+          <h3 id="vac2-title" class="vacancy-title">Regulatory Policy Analyst</h3>
+          <p class="vacancy-summary">Research, develop and review regulatory policies and frameworks governing the communications sector. You will support public consultations, analyse market developments, and contribute to the drafting of regulations and guidelines.</p>
+          <div class="vacancy-details">
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Gaborone, Botswana
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Grade D4 – D6
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+              LLB, Economics, or Public Policy degree
+            </span>
+          </div>
+          <div class="vacancy-card-footer">
+            <button class="btn-vacancy-apply" data-vacancy-id="2" data-vacancy-title="Regulatory Policy Analyst" aria-label="Apply now for Regulatory Policy Analyst">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-vacancy-details" aria-expanded="false" aria-controls="vac2-desc">View Full Details</button>
+          </div>
+          <div class="vacancy-full-desc" id="vac2-desc" hidden>
+            <h4>Key Responsibilities</h4>
+            <ul>
+              <li>Analyse regulatory frameworks and benchmark against regional best practice</li>
+              <li>Draft policy papers, consultation documents and regulatory guidelines</li>
+              <li>Conduct economic and market analysis of the communications sector</li>
+              <li>Coordinate public consultations and stakeholder engagement processes</li>
+              <li>Monitor legislative developments affecting BOCRA's mandate</li>
+            </ul>
+            <h4>Requirements</h4>
+            <ul>
+              <li>Minimum 3 years' experience in regulatory, legal or policy roles</li>
+              <li>Strong written communication and analytical skills</li>
+              <li>Knowledge of telecommunications regulatory frameworks</li>
+              <li>Postgraduate qualification is an advantage</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Vacancy 3 -->
+        <article class="vacancy-card" data-department="technical" aria-labelledby="vac3-title">
+          <div class="vacancy-card-header">
+            <div class="vacancy-meta">
+              <span class="vacancy-tag vacancy-tag--technical">Technical</span>
+              <span class="vacancy-tag vacancy-tag--type">Full-time</span>
+            </div>
+            <span class="vacancy-closing">Closes: 7 May 2026</span>
+          </div>
+          <h3 id="vac3-title" class="vacancy-title">ICT Systems Administrator</h3>
+          <p class="vacancy-summary">Administer, maintain and support BOCRA's enterprise IT infrastructure including servers, network systems, and end-user devices. Ensure system security, availability and performance across the organisation.</p>
+          <div class="vacancy-details">
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Gaborone, Botswana
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Grade D3 – D5
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+              BSc Computer Science or IT related
+            </span>
+          </div>
+          <div class="vacancy-card-footer">
+            <button class="btn-vacancy-apply" data-vacancy-id="3" data-vacancy-title="ICT Systems Administrator" aria-label="Apply now for ICT Systems Administrator">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-vacancy-details" aria-expanded="false" aria-controls="vac3-desc">View Full Details</button>
+          </div>
+          <div class="vacancy-full-desc" id="vac3-desc" hidden>
+            <h4>Key Responsibilities</h4>
+            <ul>
+              <li>Administer Windows Server, Active Directory and Office 365 environments</li>
+              <li>Manage network infrastructure including firewalls, switches and VPN</li>
+              <li>Implement and maintain IT security controls and patch management</li>
+              <li>Provide Tier 2 and 3 technical support to BOCRA staff</li>
+              <li>Maintain system documentation and business continuity plans</li>
+            </ul>
+            <h4>Requirements</h4>
+            <ul>
+              <li>Minimum 3 years' experience in IT systems administration</li>
+              <li>Microsoft, Cisco or CompTIA certifications preferred</li>
+              <li>Experience with virtualisation technologies (VMware/Hyper-V)</li>
+              <li>Strong problem-solving and communication skills</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Vacancy 4 -->
+        <article class="vacancy-card" data-department="consumer" aria-labelledby="vac4-title">
+          <div class="vacancy-card-header">
+            <div class="vacancy-meta">
+              <span class="vacancy-tag vacancy-tag--consumer">Consumer Affairs</span>
+              <span class="vacancy-tag vacancy-tag--type">Full-time</span>
+            </div>
+            <span class="vacancy-closing">Closes: 25 April 2026</span>
+          </div>
+          <h3 id="vac4-title" class="vacancy-title">Consumer Affairs Officer</h3>
+          <p class="vacancy-summary">Handle consumer complaints, mediate disputes between consumers and service providers, and conduct consumer education and awareness campaigns across Botswana's communities.</p>
+          <div class="vacancy-details">
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Gaborone / Field-based
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Grade D3 – D4
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+              Degree in Law, Social Sciences or related
+            </span>
+          </div>
+          <div class="vacancy-card-footer">
+            <button class="btn-vacancy-apply" data-vacancy-id="4" data-vacancy-title="Consumer Affairs Officer" aria-label="Apply now for Consumer Affairs Officer">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-vacancy-details" aria-expanded="false" aria-controls="vac4-desc">View Full Details</button>
+          </div>
+          <div class="vacancy-full-desc" id="vac4-desc" hidden>
+            <h4>Key Responsibilities</h4>
+            <ul>
+              <li>Receive, investigate and resolve consumer complaints against service providers</li>
+              <li>Mediate between consumers and licensed operators</li>
+              <li>Conduct outreach and consumer awareness workshops</li>
+              <li>Prepare complaint trend reports and policy recommendations</li>
+              <li>Maintain the complaints management database</li>
+            </ul>
+            <h4>Requirements</h4>
+            <ul>
+              <li>Minimum 2 years' experience in customer relations or regulatory compliance</li>
+              <li>Excellent interpersonal and conflict resolution skills</li>
+              <li>Fluency in English and Setswana</li>
+              <li>Valid Botswana driver's licence</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Vacancy 5 -->
+        <article class="vacancy-card" data-department="corporate" aria-labelledby="vac5-title">
+          <div class="vacancy-card-header">
+            <div class="vacancy-meta">
+              <span class="vacancy-tag vacancy-tag--corporate">Corporate</span>
+              <span class="vacancy-tag vacancy-tag--type">Full-time</span>
+            </div>
+            <span class="vacancy-closing">Closes: 2 May 2026</span>
+          </div>
+          <h3 id="vac5-title" class="vacancy-title">Human Resources Officer</h3>
+          <p class="vacancy-summary">Support all aspects of the HR function including recruitment, performance management, learning &amp; development, employee relations and HR administration, helping BOCRA attract and retain top talent.</p>
+          <div class="vacancy-details">
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Gaborone, Botswana
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Grade D3 – D5
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+              Degree in Human Resources Management
+            </span>
+          </div>
+          <div class="vacancy-card-footer">
+            <button class="btn-vacancy-apply" data-vacancy-id="5" data-vacancy-title="Human Resources Officer" aria-label="Apply now for Human Resources Officer">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-vacancy-details" aria-expanded="false" aria-controls="vac5-desc">View Full Details</button>
+          </div>
+          <div class="vacancy-full-desc" id="vac5-desc" hidden>
+            <h4>Key Responsibilities</h4>
+            <ul>
+              <li>Coordinate end-to-end recruitment and selection processes</li>
+              <li>Administer the performance management system</li>
+              <li>Support learning and development planning and delivery</li>
+              <li>Manage employee records and HR information systems</li>
+              <li>Provide guidance on HR policies and employee relations matters</li>
+            </ul>
+            <h4>Requirements</h4>
+            <ul>
+              <li>Minimum 3 years' experience in an HR generalist role</li>
+              <li>Knowledge of Botswana Employment Act</li>
+              <li>Proficiency with HR information systems</li>
+              <li>IHRM or CIPD membership an advantage</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Vacancy 6 -->
+        <article class="vacancy-card" data-department="technical" aria-labelledby="vac6-title">
+          <div class="vacancy-card-header">
+            <div class="vacancy-meta">
+              <span class="vacancy-tag vacancy-tag--technical">Technical</span>
+              <span class="vacancy-tag vacancy-tag--type">Contract (12 months)</span>
+            </div>
+            <span class="vacancy-closing">Closes: 11 April 2026</span>
+          </div>
+          <h3 id="vac6-title" class="vacancy-title">QoS Monitoring Technician</h3>
+          <p class="vacancy-summary">Conduct Quality of Service measurements and testing of mobile, fixed and internet networks across Botswana. Collect, analyse and report on network performance data to support regulatory enforcement activities.</p>
+          <div class="vacancy-details">
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Nationwide (Field-based)
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              Grade C2 – C4
+            </span>
+            <span class="vacancy-detail-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/></svg>
+              Diploma / Degree in Telecommunications
+            </span>
+          </div>
+          <div class="vacancy-card-footer">
+            <button class="btn-vacancy-apply" data-vacancy-id="6" data-vacancy-title="QoS Monitoring Technician" aria-label="Apply now for QoS Monitoring Technician">
+              Apply Now
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-vacancy-details" aria-expanded="false" aria-controls="vac6-desc">View Full Details</button>
+          </div>
+          <div class="vacancy-full-desc" id="vac6-desc" hidden>
+            <h4>Key Responsibilities</h4>
+            <ul>
+              <li>Perform drive tests and walk tests for mobile network QoS measurement</li>
+              <li>Operate QoS monitoring tools and equipment (e.g., TEMS, NetStar)</li>
+              <li>Analyse measurement data and prepare technical reports</li>
+              <li>Support spectrum monitoring and interference detection activities</li>
+              <li>Liaise with network operators during testing and verification</li>
+            </ul>
+            <h4>Requirements</h4>
+            <ul>
+              <li>Minimum 2 years' experience in telecommunications field testing</li>
+              <li>Experience with QoS measurement tools</li>
+              <li>Valid Botswana driver's licence (essential)</li>
+              <li>Willingness to travel extensively throughout Botswana</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- No results message (hidden by default) -->
+        <div class="careers-no-results" id="careersNoResults" hidden aria-live="polite">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <p>No vacancies found for this department at this time.</p>
+          <p>Please check back soon or <a href="#careersCTA">register your interest</a>.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- == APPLICATION MODAL == -->
+  <div class="careers-modal-overlay" id="careersModalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="careers-modal">
+      <div class="careers-modal-header">
+        <div>
+          <p class="careers-modal-label">Applying for</p>
+          <h2 id="modalTitle" class="careers-modal-title">Senior Spectrum Engineer</h2>
+        </div>
+        <button class="careers-modal-close" id="careersModalClose" aria-label="Close application form">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="careers-modal-body">
+        <!-- Step indicator -->
+        <div class="app-steps" aria-label="Application steps">
+          <div class="app-step active" data-step="1">
+            <span class="app-step-num">1</span>
+            <span class="app-step-label">Personal Details</span>
+          </div>
+          <div class="app-step-line" aria-hidden="true"></div>
+          <div class="app-step" data-step="2">
+            <span class="app-step-num">2</span>
+            <span class="app-step-label">Qualifications</span>
+          </div>
+          <div class="app-step-line" aria-hidden="true"></div>
+          <div class="app-step" data-step="3">
+            <span class="app-step-num">3</span>
+            <span class="app-step-label">Review &amp; Submit</span>
+          </div>
+        </div>
+
+        <!-- Step 1: Personal Details -->
+        <div class="app-form-step" id="appStep1">
+          <form id="careersApplicationForm" novalidate>
+            <input type="hidden" id="appVacancyId" name="vacancyId">
+            <input type="hidden" id="appVacancyTitle" name="vacancyTitle">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appFirstName">First Name <span aria-hidden="true" class="req-star">*</span></label>
+                <input type="text" id="appFirstName" name="firstName" autocomplete="given-name" required placeholder="e.g. Kefilwe" maxlength="80">
+              </div>
+              <div class="form-group">
+                <label for="appLastName">Last Name <span aria-hidden="true" class="req-star">*</span></label>
+                <input type="text" id="appLastName" name="lastName" autocomplete="family-name" required placeholder="e.g. Moagi" maxlength="80">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="appEmail">Email Address <span aria-hidden="true" class="req-star">*</span></label>
+              <input type="email" id="appEmail" name="email" autocomplete="email" required placeholder="your@email.com" maxlength="254">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="appPhone">Contact Number <span aria-hidden="true" class="req-star">*</span></label>
+                <input type="tel" id="appPhone" name="phone" autocomplete="tel" required placeholder="+267 7X XXX XXX" maxlength="20">
+              </div>
+              <div class="form-group">
+                <label for="appIdNumber">Omang / Passport No. <span aria-hidden="true" class="req-star">*</span></label>
+                <input type="text" id="appIdNumber" name="idNumber" required placeholder="National ID number" maxlength="20">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="appAddress">Residential Address</label>
+              <input type="text" id="appAddress" name="address" autocomplete="street-address" placeholder="Plot No., Street, City" maxlength="200">
+            </div>
+
+            <div class="app-form-nav">
+              <span></span>
+              <button type="button" class="btn-primary" id="appStep1Next">Next: Qualifications</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Step 2: Qualifications -->
+        <div class="app-form-step" id="appStep2" hidden>
+          <div class="form-group">
+            <label for="appHighestQual">Highest Qualification <span aria-hidden="true" class="req-star">*</span></label>
+            <select id="appHighestQual" name="highestQual" required>
+              <option value="">Select qualification level...</option>
+              <option value="certificate">Certificate / Diploma</option>
+              <option value="degree">Bachelor's Degree</option>
+              <option value="honours">Honours Degree</option>
+              <option value="masters">Master's Degree</option>
+              <option value="phd">Doctorate (PhD)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="appFieldStudy">Field of Study <span aria-hidden="true" class="req-star">*</span></label>
+            <input type="text" id="appFieldStudy" name="fieldStudy" required placeholder="e.g. Electrical Engineering" maxlength="120">
+          </div>
+
+          <div class="form-group">
+            <label for="appYearsExp">Years of Relevant Experience <span aria-hidden="true" class="req-star">*</span></label>
+            <select id="appYearsExp" name="yearsExp" required>
+              <option value="">Select experience level...</option>
+              <option value="0-1">Less than 1 year</option>
+              <option value="1-3">1 – 3 years</option>
+              <option value="3-5">3 – 5 years</option>
+              <option value="5-10">5 – 10 years</option>
+              <option value="10+">10+ years</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="appCoverLetter">Cover Letter / Motivation <span aria-hidden="true" class="req-star">*</span></label>
+            <textarea id="appCoverLetter" name="coverLetter" rows="5" required maxlength="3000"
+                      placeholder="Tell us why you are the ideal candidate for this position..."></textarea>
+            <span class="form-hint">Max 3,000 characters</span>
+          </div>
+
+          <div class="form-group">
+            <label for="appCvUpload">Upload CV (PDF or Word) <span aria-hidden="true" class="req-star">*</span></label>
+            <div class="file-upload-area" id="fileUploadArea">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+              <p>Drag &amp; drop your CV here, or <label for="appCvUpload" class="file-upload-link">browse files</label></p>
+              <p class="file-upload-hint">PDF or DOCX, max 5 MB</p>
+              <input type="file" id="appCvUpload" name="cvUpload" accept=".pdf,.doc,.docx" class="sr-only">
+            </div>
+            <div class="file-upload-chosen" id="fileUploadChosen" hidden>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span id="fileUploadName"></span>
+              <button type="button" class="file-remove-btn" id="fileRemoveBtn" aria-label="Remove selected file">×</button>
+            </div>
+          </div>
+
+          <div class="app-form-nav">
+            <button type="button" class="btn-outline-nav" id="appStep2Back">← Back</button>
+            <button type="button" class="btn-primary" id="appStep2Next">Next: Review</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Review -->
+        <div class="app-form-step" id="appStep3" hidden>
+          <div class="app-review-section" id="appReviewContent" aria-label="Review your application">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="app-declaration">
+            <label class="checkbox-label">
+              <input type="checkbox" id="appDeclaration" name="declaration" required>
+              <span>I confirm that the information provided in this application is true and accurate to the best of my knowledge. I consent to BOCRA processing my personal data for the purposes of this recruitment exercise in accordance with the Data Protection Act.</span>
+            </label>
+          </div>
+
+          <div class="app-form-nav">
+            <button type="button" class="btn-outline-nav" id="appStep3Back">← Back</button>
+            <button type="button" class="btn-primary" id="appSubmitBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Submit Application
+            </button>
+          </div>
+        </div>
+
+        <!-- Success State -->
+        <div class="app-success" id="appSuccess" hidden>
+          <div class="app-success-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Application Submitted!</h3>
+          <p>Thank you for applying. We have received your application for <strong id="appSuccessTitle"></strong> and will be in touch via the email address provided.</p>
+          <p class="app-success-ref">Your reference number: <strong id="appSuccessRef"></strong></p>
+          <button type="button" class="btn-primary" id="appSuccessClose">Close</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- == REGISTER YOUR INTEREST CTA == -->
+  <section class="careers-cta-section" id="careersCTA" aria-labelledby="careersCtaHeading">
+    <div class="container">
+      <div class="careers-cta-inner">
+        <div class="careers-cta-text">
+          <h2 id="careersCtaHeading">Don't see a suitable role?</h2>
+          <p>Register your interest and we will notify you as soon as a relevant vacancy opens. Join our talent pool and be the first to hear about new opportunities at BOCRA.</p>
+        </div>
+        <button class="btn-primary btn-cta-register" id="btnRegisterInterest">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+          Register Your Interest
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- == OFFICES == -->
+  <section class="careers-office-section" aria-labelledby="careersOfficeHeading">
+    <div class="container">
+      <span class="careers-section-label">Our Location</span>
+      <h2 id="careersOfficeHeading" class="careers-section-title">Our Offices</h2>
+      <div class="careers-office-grid">
+        <address class="careers-office-address">
+          <strong>Botswana Communications Regulatory Authority</strong><br>
+          Plot No. 50671, Independence Avenue<br>
+          P/Bag 00495<br>
+          Gaborone, Botswana<br><br>
+          <a href="tel:+26739577555">Tel: +267 395 7755</a><br>
+          <a href="tel:+26739677976">Fax: +267 396 7976</a><br>
+          <a href="mailto:info@bocra.org.bw">info@bocra.org.bw</a>
+        </address>
+        <div class="careers-office-map">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+            title="BOCRA Office Location"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            sandbox="allow-scripts allow-same-origin">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- == FOOTER == -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin">
+            </iframe>
+          </div>
+          <p>Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="BOCRA on Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on X / Twitter" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on LinkedIn" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on YouTube" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="About.html">About BOCRA</a>
+          <a href="Board.html">Board &amp; Management</a>
+          <a href="#">Mandate</a>
+          <a href="careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Regulation</h4>
+          <a href="#">Licensing</a>
+          <a href="#">Spectrum</a>
+          <a href="#">Type Approval</a>
+          <a href="#">Broadcasting</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Publications</a>
+          <a href="#">Consultations</a>
+          <a href="#">Legislation</a>
+          <a href="#">Tenders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text">
+        &copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- AI Chatbot Widget -->
+<div class="chatbot-bubble" id="chatBubble" role="status" aria-live="polite">
+  <strong class="chatbot-title">BOCRA Assistant</strong>
+  <span>How can I help you today? Ask about licences, complaints, or any BOCRA service.</span>
+</div>
+<button class="chatbot-btn" id="chatBtn" aria-label="Open BOCRA AI Assistant" aria-expanded="false">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</button>
+
+<script src="main.js" defer></script>
+</body>
+</html>

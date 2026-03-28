@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>News &amp; Events – BOCRA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- == TOP BAR == -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline: +267 316 9810">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +267 316 9810
+        </a>
+        <a href="#" aria-label="Email BOCRA">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#" aria-label="Office hours: Monday to Friday 07:30 to 16:30">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          <span data-i18n="office_hours">Mon-Fri: 07:30 - 16:30</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en" data-lang="en">English</button>
+          <button aria-pressed="false" lang="tn" data-lang="tn">Setswana</button>
+        </div>
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input id="topbarSearchInput" name="q" type="search" class="topbar-search-input"
+                placeholder="Search BOCRA…" maxlength="120" spellcheck="false"
+                autocorrect="off" autocapitalize="off" aria-label="Search BOCRA site"
+                aria-autocomplete="list" aria-controls="topbarSearchResults" aria-expanded="false">
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <ul id="topbarSearchResults" class="topbar-search-results" role="listbox" aria-label="Search suggestions" hidden></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- == HEADER == -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA logo" class="responsive-img">
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="home.html" data-i18n="nav_home">Home</a>
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_about">About</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="About.html" role="menuitem" data-i18n="nav_about_bocra">About BOCRA</a></li>
+            <li role="none"><a href="Board.html" role="menuitem" data-i18n="nav_board">Board &amp; Management</a></li>
+            <li role="none"><a href="careers.html" role="menuitem" data-i18n="nav_careers">Careers</a></li>
+          </ul>
+        </div>
+        <a href="Projects.html" data-i18n="nav_projects">Projects</a>
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_publications">Publications</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="documents.html" role="menuitem" data-i18n="nav_documents">Documents</a></li>
+            <li role="none"><a href="media.html" role="menuitem" aria-current="page" data-i18n="nav_media">Media</a></li>
+            <li role="none"><a href="telcostats.html" role="menuitem" data-i18n="nav_telecomms_stats">Telecomms Statistics</a></li>
+          </ul>
+        </div>
+        <a href="contact.html" data-i18n="nav_contact">Contact Us</a>
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_tools">BOCRA Tools</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="" role="menuitem">ASMS-WebCP</a></li>
+            <li role="none"><a href="" role="menuitem" data-i18n="nav_qos">QOS Monitoring</a></li>
+          </ul>
+        </div>
+        <a href="#" class="nav-cta" data-i18n="nav_customer_portal">Customer Portal</a>
+      </nav>
+      <button class="hamburger" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="home.html" data-i18n="nav_home">Home</a>
+  <div class="mobile-nav-item">
+    <button class="mobile-nav-parent" aria-expanded="false">
+      <span data-i18n="nav_about">About</span>
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+    </button>
+    <ul class="mobile-nav-dropdown">
+      <li><a href="About.html" data-i18n="nav_about_bocra">About BOCRA</a></li>
+      <li><a href="Board.html" data-i18n="nav_board">Board &amp; Management</a></li>
+      <li><a href="" data-i18n="nav_careers">Careers</a></li>
+    </ul>
+  </div>
+  <a href="#" data-i18n="nav_projects">Projects</a>
+  <a href="#" data-i18n="nav_documents">Documents</a>
+  <a href="media.html" aria-current="page" data-i18n="nav_media">Media</a>
+  <a href="contact.html" data-i18n="nav_contact">Contact Us</a>
+  <a href="#" data-i18n="nav_license_verification">License Verification</a>
+  <a href="#" data-i18n="nav_type_approval">Type Approval</a>
+</nav>
+
+<!-- == NOTIFICATION BANNER == -->
+<div class="notif-banner" role="alert" aria-live="polite" id="notifBanner">
+  <div class="container">
+    <div class="notif-inner">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+      <span>
+        <strong data-i18n="notif_title">Public Consultation:</strong>
+        <span data-i18n="notif_body"> Draft Electronic Communications Policy 2026 — Comment period closes 31 May 2026.</span>
+        <a href="#" data-i18n="notif_link">Submit your response</a>
+      </span>
+      <button class="notif-close" aria-label="Dismiss notification" data-dismiss="notifBanner">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- == SITE SEARCH RESULTS == -->
+<div id="search-results" class="site-search-results-section" hidden aria-live="polite" aria-atomic="true">
+  <div class="container">
+    <div class="site-search-results-header">
+      <h2 class="site-search-results-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        Search Results for: <em id="searchResultsQuery"></em>
+      </h2>
+      <button id="searchResultsClose" class="site-search-results-close" aria-label="Close search results">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <p id="searchResultsCount" class="site-search-results-count"></p>
+    <ul id="searchResultsList" class="site-search-results-list" role="list"></ul>
+    <p id="searchResultsEmpty" class="site-search-results-empty" hidden>
+      No results found. Try different keywords or <a href="contact.html">contact us</a> for help.
+    </p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- == MEDIA PAGE HERO BANNER == -->
+<section class="media-hero" aria-labelledby="mediaHeroHeading">
+  <div class="media-hero-bg" aria-hidden="true">
+    <div class="media-hero-orb media-hero-orb--1"></div>
+    <div class="media-hero-orb media-hero-orb--2"></div>
+    <div class="media-hero-grid-lines" aria-hidden="true"></div>
+  </div>
+  <div class="container">
+    <nav class="breadcrumb media-breadcrumb" aria-label="Breadcrumb">
+      <a href="home.html">Home</a>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <a href="#">Publications</a>
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+      <span aria-current="page">News &amp; Events</span>
+    </nav>
+    <div class="media-hero-content">
+      <div class="media-hero-label">
+        <span class="media-pulse-dot" aria-hidden="true"></span>
+        Latest Updates
+      </div>
+      <h1 id="mediaHeroHeading">News <span class="media-hero-amp">&amp;</span> Events</h1>
+      <p>Stay informed with official press releases, public notices, media releases, and regulatory updates from the Botswana Communications Regulatory Authority.</p>
+      <div class="media-hero-stats" aria-label="Media section statistics">
+        <div class="media-hero-stat">
+          <strong id="totalNewsCount">10</strong>
+          <span>Articles This Year</span>
+        </div>
+        <div class="media-hero-stat">
+          <strong>4</strong>
+          <span>Categories</span>
+        </div>
+        <div class="media-hero-stat">
+          <strong>2026</strong>
+          <span>Latest Year</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- == MEDIA FILTERS & CONTENT == -->
+<section class="media-body" aria-labelledby="newsListHeading">
+  <div class="container">
+    <div class="media-layout">
+
+      <!-- Main news feed -->
+      <div class="media-main" role="main">
+
+        <!-- Filter bar -->
+        <div class="media-filter-bar" role="toolbar" aria-label="Filter news articles">
+          <div class="media-filter-cats" role="group" aria-label="Filter by category">
+            <button class="media-cat-btn active" data-cat="all" aria-pressed="true">All</button>
+            <button class="media-cat-btn" data-cat="public-notice" aria-pressed="false">Public Notice</button>
+            <button class="media-cat-btn" data-cat="press-release" aria-pressed="false">Press Release</button>
+            <button class="media-cat-btn" data-cat="media-release" aria-pressed="false">Media Release</button>
+          </div>
+          <div class="media-filter-right">
+            <select class="media-year-select" id="mediaYearFilter" aria-label="Filter by year">
+              <option value="all">All Years</option>
+              <option value="2026" selected>2026</option>
+              <option value="2025">2025</option>
+            </select>
+            <div class="media-results-count" id="mediaResultsCount" aria-live="polite" aria-atomic="true">
+              Showing <strong>10</strong> articles
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured article -->
+        <article class="media-featured-card" data-cat="public-notice" data-year="2026">
+          <div class="media-featured-badge">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Featured
+          </div>
+          <div class="media-featured-inner">
+            <div class="media-featured-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--notice">Public Notice</span>
+                <time datetime="2026-03-13" class="media-date">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Fri, 13 Mar 2026
+                </time>
+              </div>
+              <h2>
+                <a href="#">BOCRA Website Development Hackathon</a>
+              </h2>
+              <p>The Botswana Communications Regulatory Authority (BOCRA) is mandated to regulate telecommunications, broadcasting, postal and Internet services in Botswana in the public interest. The BOCRA website is the Authority's primary digital platform for accessing information, regulatory publications, public consultations, consumer protection tools, and stakeholder engagement.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about BOCRA Website Development Hackathon">
+                Read Full Article
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+            <div class="media-featured-visual" aria-hidden="true">
+              <div class="media-featured-icon">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- News list heading (sr) -->
+        <h2 id="newsListHeading" class="sr-only">All News Articles</h2>
+
+        <!-- Articles list -->
+        <div class="media-articles" id="mediaArticlesList" role="list">
+
+          <!-- Article 1 -->
+          <article class="media-article-card" role="listitem" data-cat="press-release" data-year="2026">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--press">Press Release</span>
+                <time datetime="2026-03-10" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Tue, 10 Mar 2026
+                </time>
+              </div>
+              <h3><a href="#">Botswana Collaborates with Five SADC Member States to Substantially Reduce and Harmonise International Roaming Tariffs</a></h3>
+              <p>The Botswana Communications Regulatory Authority (BOCRA) informs the public that Botswana and five other SADC Member States have collaborated to substantially reduce and harmonise mobile roaming tariffs in line with the One Network Area (ONA) framework.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about SADC roaming tariff reduction">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="media-article-card" role="listitem" data-cat="public-notice" data-year="2026">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--notice">Public Notice</span>
+                <time datetime="2026-02-03" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Tue, 03 Feb 2026
+                </time>
+              </div>
+              <h3><a href="#">Expression of Interest (EOI) for Inclusion in the Botswana Communications Regulatory Authority's Supplier Database</a></h3>
+              <p>The Botswana Communications Regulatory Authority (BOCRA) or the Authority is a statutory body established under the Communications Regulatory Authority Act (CRA Act No. 19 of 2012). The Authority is mandated to regulate the communications sector in Botswana, comprising Telecommunications, Internet and Information and Communications Technologies (ICTs), Radio Communications, Broadcasting, Postal services, and related matters.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about Supplier Database EOI">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="media-article-card" role="listitem" data-cat="media-release" data-year="2026">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--media">Media Release</span>
+                <time datetime="2026-02-03" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Tue, 03 Feb 2026
+                </time>
+              </div>
+              <h3><a href="#">BOCRA Approves Reduced Data Prices for Botswana Telecommunications Corporation (BTC)</a></h3>
+              <p>The Public is hereby notified that in line with its mandate of promoting access to affordable communication services, the Botswana Communications Regulatory Authority (BOCRA) has approved reduced tariffs for Botswana Telecommunications Corporation (BTC) data services with immediate effect.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about BTC data price reduction">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 4 -->
+          <article class="media-article-card" role="listitem" data-cat="public-notice" data-year="2026">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--notice">Public Notice</span>
+                <time datetime="2026-01-26" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Mon, 26 Jan 2026
+                </time>
+              </div>
+              <h3><a href="#">IIA Commercial Broadcasting Radio Station Licence</a></h3>
+              <p>The Botswana Communications Regulatory Authority (BOCRA) wishes to inform the public of an administrative error relating to the tender closing time, which resulted in bidders submitting their proposals at different times. In the interest of fairness and transparency, BOCRA will allow bidders who submitted their proposals between 1200 and 1700hrs on Friday 23 January 2026, to have their bids opened publicly.</p>
+              <div class="media-address-block">
+                <strong>Botswana Communications Regulatory Authority</strong>
+                <span>Plot 50671 Independence Avenue</span>
+              </div>
+              <a href="#" class="media-read-more" aria-label="Read more about Commercial Broadcasting Radio Station Licence">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 5 -->
+          <article class="media-article-card" role="listitem" data-cat="press-release" data-year="2025">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--press">Press Release</span>
+                <time datetime="2025-11-27" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Thu, 27 Nov 2025
+                </time>
+              </div>
+              <h3><a href="#">BOCRA Approves Reduced Data Prices for Orange Botswana</a></h3>
+              <p>The Botswana Communications Regulatory Authority (BOCRA) informs the public that Orange Botswana has reduced its retail data tariffs following implementation of the recommendations of the pricing and costing study conducted by BOCRA in May 2025.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about Orange Botswana data price reduction">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 6 -->
+          <article class="media-article-card" role="listitem" data-cat="public-notice" data-year="2025">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--notice">Public Notice</span>
+                <time datetime="2025-10-10" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Fri, 10 Oct 2025
+                </time>
+              </div>
+              <h3><a href="#">Invitation to Apply for Licensing of Commercial Broadcasting Radio Stations</a></h3>
+              <p>Click here to view and download Invitation to Apply for Licensing of Commercial Broadcasting Radio Stations.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about Commercial Broadcasting Radio Station licensing">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 7 -->
+          <article class="media-article-card" role="listitem" data-cat="press-release" data-year="2025">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--press">Press Release</span>
+                <time datetime="2025-09-22" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Mon, 22 Sep 2025
+                </time>
+              </div>
+              <h3><a href="#">Mobile Network Operators (MNOs) Reduce Tariffs</a></h3>
+              <p>In pursuit of its mandate of promoting affordability of communications services and in line with the ideals of a digital economy, the Botswana Communications Regulatory Authority (BOCRA) conducted a costing and pricing study aimed at determining the actual costs of delivering various communications services in Botswana.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about MNO tariff reduction">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 8 -->
+          <article class="media-article-card" role="listitem" data-cat="press-release" data-year="2025">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--press">Press Release</span>
+                <time datetime="2025-07-14" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Mon, 14 Jul 2025
+                </time>
+              </div>
+              <h3><a href="#">BOCRA Newsletter – July 2025 (Issue 001)</a></h3>
+              <p>Click here to read and download the BOCRA Newsletter Issue 001.</p>
+              <a href="#" class="media-read-more" aria-label="Download BOCRA Newsletter July 2025">
+                Download Newsletter
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="8 17 12 21 16 17"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.88 18.09A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.29"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 9 -->
+          <article class="media-article-card" role="listitem" data-cat="press-release" data-year="2025">
+            <div class="media-article-accent" aria-hidden="true"></div>
+            <div class="media-article-body">
+              <div class="media-meta">
+                <span class="media-tag media-tag--press">Press Release</span>
+                <time datetime="2025-06-24" class="media-date">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Tue, 24 Jun 2025
+                </time>
+              </div>
+              <h3><a href="#">BOCRA Directs Mobile Network Operators to Revise Tariffs</a></h3>
+              <p>The Botswana Communications Regulatory Authority (BOCRA or the Authority) informs the public that it has conducted a comprehensive costing and pricing study aimed at determining the actual costs of delivering various communications services in Botswana.</p>
+              <a href="#" class="media-read-more" aria-label="Read more about MNO tariff revision directive">
+                Read More
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div><!-- /#mediaArticlesList -->
+
+        <!-- No results message -->
+        <div class="media-no-results" id="mediaNoResults" hidden role="status" aria-live="polite">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <p>No articles found for the selected filters.</p>
+          <button class="media-reset-btn" id="mediaResetFilters">Clear Filters</button>
+        </div>
+
+        <!-- Pagination -->
+        <nav class="media-pagination" aria-label="News pagination">
+          <button class="media-page-btn" aria-label="Previous page" disabled>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <button class="media-page-btn active" aria-current="page" aria-label="Page 1">1</button>
+          <button class="media-page-btn" aria-label="Page 2">2</button>
+          <button class="media-page-btn" aria-label="Page 3">3</button>
+          <span class="media-page-ellipsis">…</span>
+          <button class="media-page-btn" aria-label="Page 9">9</button>
+          <button class="media-page-btn" aria-label="Next page">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </nav>
+
+      </div><!-- /.media-main -->
+
+      <!-- Sidebar -->
+      <aside class="media-sidebar" aria-label="Media sidebar">
+
+        <!-- Apply for a License -->
+        <div class="media-sidebar-card media-license-card">
+          <div class="media-license-header">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+            </svg>
+            <h3>Apply For A License</h3>
+          </div>
+          <p>Choose the type of license you are applying for from the following list</p>
+          <div class="media-license-select-wrap">
+            <select class="media-license-select" id="licenseTypeSelect" aria-label="Choose license type">
+              <option value="">Choose a License…</option>
+              <option value="telecom">Telecommunications</option>
+              <option value="broadcast">Broadcasting</option>
+              <option value="internet">Internet Service Provider</option>
+              <option value="postal">Postal Services</option>
+              <option value="spectrum">Spectrum Assignment</option>
+            </select>
+            <svg class="media-select-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <button class="media-license-btn" id="licenseApplyBtn" aria-label="Start license application">
+            Start Application
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <!-- Complaints Process -->
+        <div class="media-sidebar-card media-complaints-card">
+          <div class="media-complaints-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3>Complaints Process</h3>
+          <p>BOCRA will investigate a consumer complaint against a service provider if there is sufficient evidence to establish.</p>
+          <a href="#" class="media-complaint-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            File A Complaint
+          </a>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="media-sidebar-card">
+          <h3 class="media-sidebar-title">Quick Links</h3>
+          <nav class="media-quick-links" aria-label="Media quick links">
+            <a href="#">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              Regulatory Documents
+            </a>
+            <a href="#">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              Telecomms Statistics
+            </a>
+            <a href="#">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              License Verification
+            </a>
+            <a href="#">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Type Approval Portal
+            </a>
+            <a href="#">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              BOCRA Staff Mail Portal
+            </a>
+          </nav>
+        </div>
+
+        <!-- Subscribe -->
+        <div class="media-sidebar-card media-subscribe-card">
+          <div class="media-subscribe-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+            </svg>
+          </div>
+          <h3>Stay Updated</h3>
+          <p>Get the latest BOCRA news and regulatory updates delivered to your inbox.</p>
+          <form class="media-subscribe-form" id="mediaSubscribeForm" novalidate>
+            <label for="subscribeEmail" class="sr-only">Email address</label>
+            <input type="email" id="subscribeEmail" name="email" placeholder="your@email.com" autocomplete="email" maxlength="254" required>
+            <button type="submit" aria-label="Subscribe to BOCRA updates">
+              Subscribe
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </form>
+        </div>
+
+      </aside><!-- /.media-sidebar -->
+
+    </div><!-- /.media-layout -->
+  </div>
+</section>
+
+</main>
+
+<!-- == FOOTER == -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin">
+            </iframe>
+          </div>
+          <p data-i18n="footer_brand_text">Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="BOCRA on Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on X / Twitter" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on LinkedIn" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on YouTube" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_about_heading">About</h4>
+          <a href="#" data-i18n="nav_about_bocra">About BOCRA</a>
+          <a href="#" data-i18n="nav_board">Board &amp; Management</a>
+          <a href="#" data-i18n="footer_mandate">Mandate</a>
+          <a href="#" data-i18n="nav_careers">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_regulation_heading">Regulation</h4>
+          <a href="#" data-i18n="footer_licensing">Licensing</a>
+          <a href="#" data-i18n="footer_spectrum">Spectrum</a>
+          <a href="#" data-i18n="nav_type_approval">Type Approval</a>
+          <a href="#" data-i18n="svc2_title">Broadcasting</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_resources_heading">Resources</h4>
+          <a href="#" data-i18n="nav_publications">Publications</a>
+          <a href="#" data-i18n="footer_consultations">Consultations</a>
+          <a href="#" data-i18n="footer_legislation">Legislation</a>
+          <a href="#" data-i18n="footer_tenders">Tenders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text" data-i18n="footer_copyright">
+        &copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- AI Chatbot Widget -->
+<div class="chatbot-bubble" id="chatBubble" role="status" aria-live="polite">
+  <strong class="chatbot-title" data-i18n="chat_title">BOCRA Assistant</strong>
+  <span data-i18n="chat_body">How can I help you today? Ask about licences, complaints, or any BOCRA service.</span>
+</div>
+<button class="chatbot-btn" id="chatBtn" aria-label="Open BOCRA AI Assistant" aria-expanded="false">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</button>
+
+<script src="main.js" defer></script>
+</body>
+</html>

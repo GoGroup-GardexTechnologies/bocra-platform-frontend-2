@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>About BOCRA – Botswana Communications Regulatory Authority</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- ══ TOP BAR ══ -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +267 316 9810
+        </a>
+        <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Mon–Fri: 07:30 – 16:30
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en">English</button>
+          <button aria-pressed="false" lang="tn">Setswana</button>
+        </div>
+
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="Home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA logo" class="responsive-img">
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="Home.html">Home</a>
+
+         <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+    About
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="Board.html" role="menuitem">Board &amp; Management</a></li>
+    <li role="none"><a href="careers.html" role="menuitem">Careers</a></li>
+  </ul>
+</div>
+
+        <a href="Projects.html">Projects</a>
+
+             <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   Publications
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="documents.html" role="menuitem">Documents</a></li>
+     <li role="none"><a href="telcostats.html" role="menuitem">Telecomms Statistics</a></li>
+  </ul>
+</div>
+
+        <a href="contact.html">Contact Us</a>
+
+            <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   BOCRA Tools
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+    <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem">QOS Monitoring</a></li>
+   
+  </ul>
+</div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta">Customer Portal</a>
+      </nav>
+      <button class="hamburger" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="#">Home</a>
+
+  <div class="mobile-nav-item">
+  <button class="mobile-nav-parent" aria-expanded="false">
+    About
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </button>
+  <ul class="mobile-nav-dropdown">
+    <li><a href="Board.html">Board &amp; Management</a></li>
+    <li><a href="">Careers</a></li>
+  </ul>
+</div>
+
+  <a href="#">Projects</a>
+  <a href="#">Documents</a>
+  <a href="#">Complaints</a>
+  <a href="contact.html">Contact Us</a>
+  <a href="#">License Verification</a>
+  <a href="#">Type Approval</a>
+</nav>
+
+<main id="main">
+
+<!-- ══ HERO ══ -->
+<section class="ab-hero" aria-labelledby="abHeroH1">
+  <div class="ab-hero-canvas" aria-hidden="true">
+    <div class="ab-hero-dots">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="ab-hero-ring" aria-hidden="true"></div>
+  </div>
+  <div class="container">
+    <div class="ab-hero-content">
+      <ol class="breadcrumb-nav" aria-label="Breadcrumb">
+        <li><a href="Home.html">Home</a></li>
+        <li class="sep" aria-hidden="true">/</li>
+        <li class="current" aria-current="page">About BOCRA</li>
+      </ol>
+      <div class="ab-eyebrow">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        Established 2013
+      </div>
+      <h1 id="abHeroH1">Regulating <em>Communications</em><br>for a Connected Botswana</h1>
+      <p class="ab-hero-lead">BOCRA is the converged regulatory authority for telecommunications, broadcasting, postal services, and internet — enabling competition, innovation, and universal access for every Botswana citizen.</p>
+      <div class="ab-hero-kpis" role="list" aria-label="Key statistics">
+        <div class="ab-kpi" role="listitem"><strong>2013</strong><span>Established</span></div>
+        <div class="ab-kpi" role="listitem"><strong>4</strong><span>Regulated Sectors</span></div>
+        <div class="ab-kpi" role="listitem"><strong>40+</strong><span>Licensed Operators</span></div>
+        <div class="ab-kpi" role="listitem"><strong>3.2M+</strong><span>Subscribers Protected</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ SECTOR BAND ══ -->
+<div class="ab-sector-band" role="list" aria-label="Regulated sectors">
+  <div class="ab-band-item" role="listitem">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+    Telecommunications
+  </div>
+  <div class="ab-band-item" role="listitem">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="17 2 12 7 7 2"/></svg>
+    Broadcasting
+  </div>
+  <div class="ab-band-item" role="listitem">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18"/></svg>
+    Postal Services
+  </div>
+  <div class="ab-band-item" role="listitem">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    Internet Services
+  </div>
+</div>
+
+<!-- ══ PROFILE ══ -->
+<section class="ab-profile" aria-labelledby="abProfileH2">
+  <div class="container">
+    <div class="ab-profile-grid">
+      <div class="ab-profile-body">
+        <div class="ab-section-label">Our Profile</div>
+        <h2 class="ab-profile-title" id="abProfileH2">Built to Regulate.<br><em>Driven to Serve.</em></h2>
+        <p>The Botswana Communications Regulatory Authority (BOCRA) was established through the Communications Regulatory Authority Act, 2012 (CRA Act) on the 1st of April 2013 to regulate the communications sector in Botswana, comprising telecommunications, Internet and ICTs, radio communications, broadcasting, postal services and related matters.</p>
+        <p>The CRA Act replaced the Broadcasting Act (Cap. 72:04) and the Telecommunications Act (Cap. 72:03), creating a converged and integrated regulatory authority for the communications industry — in alignment with the Botswana National Digital Economy Roadmap and the National Economic Transformation Programme.</p>
+        <a class="ab-dl-btn" href="#" role="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          Download CRA Act 2012
+        </a>
+      </div>
+
+      <!-- ══ ENHANCED MISSION & VISION ══ -->
+      <div class="ab-mvv">
+
+        <!-- MISSION -->
+        <div class="ab-mv-card mission" aria-labelledby="abMissionH3">
+          <div class="ab-mv-accent-bar"></div>
+          <div class="ab-mv-top-row">
+            <div class="ab-mv-icon-circle mission-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <div class="ab-mv-label">Our Mission</div>
+          </div>
+          <h3 id="abMissionH3">What We're<br>Here to Do</h3>
+          <p>To regulate the Communications sector for the promotion of competition, innovation, consumer protection and universal access.</p>
+          <div class="ab-mv-pill-row" aria-hidden="true">
+            <span class="ab-mv-pill">Competition</span>
+            <span class="ab-mv-pill">Innovation</span>
+            <span class="ab-mv-pill">Access</span>
+          </div>
+          <div class="ab-mv-icon-bg" aria-hidden="true">
+            <svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width=".6"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+        </div>
+
+        <!-- VISION -->
+        <div class="ab-mv-card vision" aria-labelledby="abVisionH3">
+          <div class="ab-mv-accent-bar"></div>
+          <div class="ab-mv-top-row">
+            <div class="ab-mv-icon-circle vision-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div class="ab-mv-label">Our Vision</div>
+          </div>
+          <h3 id="abVisionH3">Where We're<br>Going Together</h3>
+          <p>A connected and Digitally Driven Society — where every citizen in Botswana can access and benefit from modern communications services.</p>
+          <div class="ab-mv-pill-row" aria-hidden="true">
+            <span class="ab-mv-pill">Digital Society</span>
+            <span class="ab-mv-pill">Connectivity</span>
+          </div>
+          <div class="ab-mv-icon-bg" aria-hidden="true">
+            <svg width="110" height="110" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width=".6"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CORE VALUES ══ -->
+<section class="ab-values" aria-labelledby="abValuesH2">
+  <div class="container">
+    <div class="ab-section-label">What We Stand For</div>
+    <h2 class="ab-values-title" id="abValuesH2">Our Core Values</h2>
+    <p class="ab-values-sub">The principles guiding every decision, regulation, and public interaction at BOCRA.</p>
+    <div class="ab-values-grid" role="list">
+
+      <div class="ab-val-card" role="listitem">
+        <div class="ab-val-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+        <h3>Excellence</h3>
+        <p>We strive to be the world-class leader in regulatory services through committed teams and impeccable customer service.</p>
+      </div>
+
+      <div class="ab-val-card" role="listitem">
+        <div class="ab-val-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+            <path d="M13.5 2.5L18 9.27l7.5 1.09-5.5 5.36 1.3 7.54L15 19.77l-6.3 3.49 1.3-7.54L4.5 10.36l7.5-1.09z"/>
+            <polyline fill="none" stroke="currentColor" stroke-width="2.5" points="13 17 18 12 13 7"/>
+            <polyline fill="none" stroke="currentColor" stroke-width="2.5" points="6 17 11 12 6 7"/>
+          </svg>
+        </div>
+        <h3>Proactiveness</h3>
+        <p>We are forward looking in the delivery of our mandate, keeping pace with evolving industry trends and the sector's future needs.</p>
+      </div>
+
+      <div class="ab-val-card" role="listitem">
+        <div class="ab-val-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+          </svg>
+        </div>
+        <h3>Integrity</h3>
+        <p>We demonstrate openness, honesty and accountability in all our decisions and in every action we take on behalf of the public.</p>
+      </div>
+
+      <div class="ab-val-card" role="listitem">
+        <div class="ab-val-icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
+            <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+          </svg>
+        </div>
+        <h3>People</h3>
+        <p>We believe our people drive our success. We harness and develop individual skills and strengths to work as one unified team.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CORE BUSINESS ══ -->
+<section class="ab-business" aria-labelledby="abBizH2">
+  <div class="container">
+    <div class="ab-business-grid">
+      <div class="ab-business-body">
+        <div class="ab-section-label">Strategic Pillars</div>
+        <h2 class="ab-business-title" id="abBizH2">Core Business &amp;<br>Strategic Focus</h2>
+        <p>BOCRA leads in areas that drive advancement of the communications sector — enabling universal access to enhanced services, economic opportunities, employment creation, and sustainable growth toward a Digitally Connected Society.</p>
+        <p>To achieve this, BOCRA pursues six key success factors:</p>
+        <div class="ab-pillars" role="list">
+          <div class="ab-pillar" role="listitem"><span class="ab-pillar-dot"></span>Competition</div>
+          <div class="ab-pillar" role="listitem"><span class="ab-pillar-dot"></span>Universal Access and Service</div>
+          <div class="ab-pillar" role="listitem"><span class="ab-pillar-dot"></span>Consumer Protection</div>
+          <div class="ab-pillar" role="listitem"><span class="ab-pillar-dot"></span>Resource Optimisation</div>
+          <div class="ab-pillar" role="listitem"><span class="ab-pillar-dot"></span>Talent Management</div>
+          <div class="ab-pillar" role="listitem"><span class="ab-pillar-dot"></span>Stakeholder Engagement</div>
+        </div>
+      </div>
+      <div class="ab-stats-block" role="list" aria-label="Key statistics">
+        <div class="ab-stat-tile" role="listitem"><div class="ab-stat-num">2013</div><div class="ab-stat-desc">Year Established</div></div>
+        <div class="ab-stat-tile" role="listitem"><div class="ab-stat-num">4</div><div class="ab-stat-desc">Regulated Sectors</div></div>
+        <div class="ab-stat-tile" role="listitem"><div class="ab-stat-num">40+</div><div class="ab-stat-desc">Licensed Operators</div></div>
+        <div class="ab-stat-tile" role="listitem"><div class="ab-stat-num">3.2M</div><div class="ab-stat-desc">Subscribers Protected</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="ab-cta" aria-label="Call to action">
+  <div class="container">
+    <div class="ab-cta-inner">
+      <div>
+        <h2>Ready to interact with BOCRA?</h2>
+        <p>Licensing, complaints, and regulatory services — all online, 24/7.</p>
+      </div>
+      <div class="ab-cta-btns">
+        <a href="https://portal.bocrahackathon.site/login" class="ab-btn-yellow" role="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Customer Portal
+        </a>
+        <a href="#" class="ab-btn-ghost" role="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin"></iframe>
+          </div>
+          <p>Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-link" aria-label="X / Twitter" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a href="#" class="social-link" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" class="social-link" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>About</h4><a href="About.html">About BOCRA</a><a href="Board.html">Board &amp; Management</a><a href="#">Mandate</a><a href="#">Careers</a></div>
+        <div class="footer-col"><h4>Regulation</h4><a href="#">Licensing</a><a href="#">Spectrum</a><a href="#">Type Approval</a><a href="#">Broadcasting</a></div>
+        <div class="footer-col"><h4>Resources</h4><a href="#">Publications</a><a href="#">Consultations</a><a href="#">Legislation</a><a href="#">Tenders</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text">&copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

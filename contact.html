@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self' https://api.anthropic.com;
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self' https://api.anthropic.com;
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Contact Us – BOCRA | Botswana Communications Regulatory Authority</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ══ TOP BAR ══ -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline: +267 316 9810">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +267 316 9810
+        </a>
+       <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#" aria-label="Office hours: Monday to Friday 07:30 to 16:30">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          Mon–Fri: 07:30 – 16:30
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en">English</button>
+          <button aria-pressed="false" lang="tn">Setswana</button>
+        </div>
+
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <a href="Home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA – Botswana Communications Regulatory Authority logo" class="responsive-img">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="Home.html">Home</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            About
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="About.html" role="menuitem">About BOCRA</a></li>
+            <li role="none"><a href="Board.html" role="menuitem">Board &amp; Management</a></li>
+            <li role="none"><a href="careers.html" role="menuitem">Careers</a></li>
+          </ul>
+        </div>
+
+        <a href="Projects.html">Projects</a>
+
+                <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   Publications
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="documents.html" role="menuitem">Documents</a></li>
+    <li role="none"><a href="telcostats.html" role="menuitem">Telecomms Statistics</a></li>
+  </ul>
+</div>
+
+<a href="contact.html" class="active" aria-current="page">Contact Us</a>
+  
+            <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   BOCRA Tools
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+    <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem">QOS Monitoring</a></li>
+  
+  </ul>
+</div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta">Customer Portal</a>
+      </nav>
+
+      <button class="hamburger" id="mobileMenuBtn"
+              aria-expanded="false"
+              aria-controls="mobileNav"
+              aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="Home.html">Home</a>
+  <div class="mobile-nav-item">
+    <button class="mobile-nav-parent" aria-expanded="false">
+      About
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9"/>
+      </svg>
+    </button>
+    <ul class="mobile-nav-dropdown">
+      <li><a href="About.html">About BOCRA</a></li>
+      <li><a href="Board.html">Board &amp; Management</a></li>
+      <li><a href="#">Careers</a></li>
+    </ul>
+  </div>
+  <a href="#">Projects</a>
+
+   <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   Publications
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="" role="menuitem">Documents</a></li>
+
+  </ul>
+</div>
+ 
+  <a href="#">License Verification</a>
+</nav>
+
+<!-- ══ MAIN ══ -->
+<main id="main">
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="contact-hero" aria-labelledby="contactHeroHeading">
+    <div class="hero-flag" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="Home.html">Home</a></li>
+          <li aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></li>
+          <li aria-current="page">Contact Us</li>
+        </ol>
+      </nav>
+      <div class="contact-hero-inner">
+        <div class="contact-hero-content">
+          <div class="hero-badge">
+            <span aria-hidden="true"></span>
+            Get In Touch
+          </div>
+          <h1 id="contactHeroHeading">
+            We're Here to <em>Help You</em>
+          </h1>
+          <p>Reach our team for licensing enquiries, regulatory guidance, consumer complaints, or general information about BOCRA's services and mandate.</p>
+          <div class="contact-hero-actions">
+            <a href="#complaint-form" class="btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              Lodge a Complaint
+            </a>
+            <a href="#contact-cards" class="btn-outline">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              Contact Details
+            </a>
+          </div>
+        </div>
+        <div class="contact-hero-deco" aria-hidden="true">
+          <div class="deco-ring deco-ring-1"></div>
+          <div class="deco-ring deco-ring-2"></div>
+          <div class="deco-ring deco-ring-3"></div>
+          <div class="deco-pill deco-pill-1">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +267 316 9810
+          </div>
+          <div class="deco-pill deco-pill-2">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7f161119103f1d101c0d1e51100d18511d08">[email&#160;protected]</a>
+          </div>
+          <div class="deco-pill deco-pill-3">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Fairgrounds, Gaborone
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT CARDS ══ -->
+  <section class="contact-cards-section" id="contact-cards" aria-labelledby="contactCardsHeading">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title" id="contactCardsHeading">Contact Channels</h2>
+        <p class="section-sub">Multiple ways to reach the Botswana Communications Regulatory Authority — choose what works best for you.</p>
+      </div>
+
+      <div class="contact-cards-grid">
+
+        <article class="contact-card contact-card--phone">
+          <div class="contact-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div class="contact-card-label">Telephone</div>
+          <h3>Main Switchboard</h3>
+          <div class="contact-card-detail">
+            <a href="tel:+26731698100">+267 316 9810</a>
+          </div>
+          <div class="contact-card-detail">
+            <a href="tel:+26736312000">+267 363 1200</a>
+            <span class="detail-note">Consumer Helpline</span>
+          </div>
+          <p class="contact-card-note">Available Monday to Friday, 07:30 – 16:30 (CAT)</p>
+        </article>
+
+        <article class="contact-card contact-card--email">
+          <div class="contact-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </div>
+          <div class="contact-card-label">Email</div>
+          <h3>Electronic Mail</h3>
+          <div class="contact-card-detail">
+            <a href="/cdn-cgi/l/email-protection#ff96919990bf9d909c8d9ed1908d98d19d88"><span class="__cf_email__" data-cfemail="4c25222a230c2e232f3e2d62233e2b622e3b">[email&#160;protected]</span></a>
+            <span class="detail-note">General Enquiries</span>
+          </div>
+          <div class="contact-card-detail">
+            <a href="/cdn-cgi/l/email-protection#3f5c50524f535e56514b4c7f5d505c4d5e11504d58115d48"><span class="__cf_email__" data-cfemail="1675797b667a777f78626556747975647738796471387461">[email&#160;protected]</span></a>
+            <span class="detail-note">Consumer Complaints</span>
+          </div>
+          <p class="contact-card-note">We aim to respond within 3 working days.</p>
+        </article>
+
+        <article class="contact-card contact-card--address">
+          <div class="contact-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="contact-card-label">Physical Address</div>
+          <h3>Head Office</h3>
+          <div class="contact-card-detail address-block">
+            <address>
+              Plot 50671, Fairgrounds<br>
+              Gaborone, Botswana<br>
+              P.O. Box 494, Gaborone
+            </address>
+          </div>
+          <p class="contact-card-note">Visitor access via the main reception. No appointment required for general enquiries.</p>
+        </article>
+
+        <article class="contact-card contact-card--fax">
+          <div class="contact-card-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="22 17 13 17"/><polyline points="22 13 13 13"/>
+              <rect x="2" y="3" width="9" height="18" rx="2"/>
+              <path d="M13 8h8a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-1"/>
+              <circle cx="6" cy="20" r="1"/>
+            </svg>
+          </div>
+          <div class="contact-card-label">Fax</div>
+          <h3>Facsimile</h3>
+          <div class="contact-card-detail">
+            <a href="tel:+26731695035">+267 316 9505</a>
+          </div>
+          <p class="contact-card-note">For formal regulatory correspondence and document submissions requiring facsimile transmission.</p>
+        </article>
+
+      </div>
+
+      <!-- Office Hours Strip -->
+      <div class="office-hours-strip">
+        <div class="office-hours-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          <div>
+            <strong>Office Hours</strong>
+            <span>Monday – Friday: 07:30 – 16:30</span>
+          </div>
+        </div>
+        <div class="hours-divider" aria-hidden="true"></div>
+        <div class="office-hours-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          <div>
+            <strong>Weekends &amp; Public Holidays</strong>
+            <span>Office Closed</span>
+          </div>
+        </div>
+        <div class="hours-divider" aria-hidden="true"></div>
+        <div class="office-hours-item">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <div>
+            <strong>Time Zone</strong>
+            <span>Central Africa Time (UTC+2)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MAP SECTION ══ -->
+  <section class="map-section" aria-labelledby="mapHeading">
+    <div class="container">
+      <div class="map-section-inner">
+        <div class="map-info">
+          <div class="section-label">Our Location</div>
+          <h2 id="mapHeading">Find Our Office</h2>
+          <p>BOCRA's head office is situated at Fairgrounds Office Park — one of Gaborone's premier commercial precincts, easily accessible from the city centre.</p>
+
+          <div class="map-directions">
+            <h3>Directions &amp; Access</h3>
+            <ul class="directions-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                <span>Approximately 5 km from Gaborone Central Bus Terminal</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                <span>Free visitor parking available on site</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                <span>Accessible entrance and facilities for persons with disabilities</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                <span>Reception open during all office hours — no appointment necessary for walk-ins</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="map-address-chip">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+            <address>Plot 50671, Fairgrounds, Gaborone, Botswana</address>
+          </div>
+        </div>
+
+        <div class="map-embed-wrapper">
+          <div class="map-embed-label" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            BOCRA Head Office — Fairgrounds, Gaborone
+          </div>
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+            title="BOCRA Office Location — Plot 50671, Fairgrounds, Gaborone"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            sandbox="allow-scripts allow-same-origin"
+            aria-label="Interactive map showing BOCRA office location at Fairgrounds, Gaborone">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ COMPLAINT / GRIEVANCE FORM ══ -->
+  <section class="complaint-section" id="complaint-form" aria-labelledby="complaintHeading">
+    <div class="container">
+      <div class="complaint-section-inner">
+
+        <div class="complaint-intro">
+          <div class="section-label">Consumer Protection</div>
+          <h2 id="complaintHeading">Lodge a Complaint</h2>
+          <p>BOCRA is mandated to protect the interests of consumers of communications services. If a service provider has failed to resolve your complaint, we can intervene on your behalf.</p>
+
+          <div class="complaint-steps">
+            <div class="step">
+              <div class="step-num">01</div>
+              <div class="step-body">
+                <strong>Contact Your Provider First</strong>
+                <span>Raise the issue directly with your service provider and allow a reasonable period for resolution.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">02</div>
+              <div class="step-body">
+                <strong>Escalate to BOCRA</strong>
+                <span>If unsatisfied, submit a formal complaint to BOCRA using the form opposite.</span>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">03</div>
+              <div class="step-body">
+                <strong>We Investigate</strong>
+                <span>BOCRA will acknowledge your complaint within 2 working days and commence an investigation.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="complaint-sectors">
+            <div class="sector-tag sector-telecom">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Telecommunications
+            </div>
+            <div class="sector-tag sector-internet">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              Internet Services
+            </div>
+            <div class="sector-tag sector-broadcast">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M1 6c0-1 .5-2 1.5-2.7A4 4 0 0 1 6 3a4 4 0 0 1 3.5.3 3.5 3.5 0 0 0 5 0A4 4 0 0 1 18 3a4 4 0 0 1 3.5.3C22.5 4 23 5 23 6v12c0 1-.5 2-1.5 2.7A4 4 0 0 1 18 21a4 4 0 0 1-3.5-.3 3.5 3.5 0 0 0-5 0A4 4 0 0 1 6 21a4 4 0 0 1-3.5-.3C1.5 20 1 19 1 18V6z"/></svg>
+              Broadcasting
+            </div>
+            <div class="sector-tag sector-postal">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Postal Services
+            </div>
+          </div>
+        </div>
+
+        <div class="complaint-form-card" role="form" aria-labelledby="complaintFormHeading">
+          <div class="form-card-header">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <h3 id="complaintFormHeading">Submit a Complaint</h3>
+          </div>
+
+          <form id="contactComplaintForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfname">First Name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="cfname" name="fname" autocomplete="given-name" required placeholder="e.g. Kefilwe" maxlength="80">
+              </div>
+              <div class="form-group">
+                <label for="clname">Surname <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="clname" name="lname" autocomplete="family-name" required placeholder="e.g. Moagi" maxlength="80">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cemail">Email Address <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="cemail" name="email" autocomplete="email" required placeholder="your@email.com" maxlength="254">
+            </div>
+
+            <div class="form-group">
+              <label for="cphone">Contact Number</label>
+              <input type="tel" id="cphone" name="phone" autocomplete="tel" placeholder="+267 7X XXX XXX" maxlength="20">
+            </div>
+
+            <div class="form-group">
+              <label for="csector">Sector of Complaint <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrapper">
+                <select id="csector" name="sector" required>
+                  <option value="">Select a sector…</option>
+                  <option value="telecommunications">Telecommunications</option>
+                  <option value="internet">Internet Services</option>
+                  <option value="broadcasting">Broadcasting</option>
+                  <option value="postal">Postal Services</option>
+                  <option value="other">Other</option>
+                </select>
+                <svg class="select-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cprovider">Service Provider</label>
+              <input type="text" id="cprovider" name="provider" placeholder="e.g. Mascom, Orange, BTC…" maxlength="120">
+            </div>
+
+            <div class="form-group">
+              <label for="ccomplaint">Complaint Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="ccomplaint" name="complaint" rows="5" required maxlength="2000"
+                        placeholder="Describe your issue clearly, including any reference numbers from the service provider, dates, and steps already taken…"></textarea>
+              <div class="char-counter" aria-live="polite" id="charCounter">0 / 2000</div>
+            </div>
+
+            <div class="form-error" id="formError" role="alert" aria-live="assertive" hidden></div>
+
+            <button type="submit" class="btn-submit-contact" id="complaintSubmitBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+              Submit Complaint
+            </button>
+
+            <p class="form-privacy-note">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Your information is handled in accordance with the <a href="#">BOCRA Privacy Policy</a>.
+            </p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FAQ SECTION ══ -->
+  <section class="contact-faq" aria-labelledby="faqHeading">
+    <div class="container">
+      <div class="section-header centered">
+        <div class="section-label">Quick Answers</div>
+        <h2 class="section-title" id="faqHeading">Frequently Asked Questions</h2>
+        <p class="section-sub">Common queries about reaching BOCRA and our complaint resolution process.</p>
+      </div>
+
+      <div class="faq-list" role="list">
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq-panel-1">
+            <span>How long does BOCRA take to resolve a complaint?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-panel" id="faq-panel-1" role="region">
+            <p>BOCRA acknowledges all formal complaints within 2 working days of receipt. Simple complaints are typically resolved within 21 working days. Complex regulatory matters may take longer, and you will be kept informed of progress throughout the process.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq-panel-2">
+            <span>Do I need to contact my service provider before lodging with BOCRA?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-panel" id="faq-panel-2" role="region">
+            <p>Yes. BOCRA's dispute resolution process requires that you first attempt to resolve the matter directly with the service provider. You should allow the provider a reasonable opportunity (typically 7–14 days) to address your concern. If unsatisfied, you may then escalate to BOCRA with evidence of your prior contact.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq-panel-3">
+            <span>Is there a fee for lodging a complaint with BOCRA?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-panel" id="faq-panel-3" role="region">
+            <p>No. BOCRA's consumer complaint and mediation services are entirely free of charge. There are no fees at any stage of the process for complainants. BOCRA is funded through licence fees paid by the industry it regulates.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq-panel-4">
+            <span>What types of complaints can BOCRA handle?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-panel" id="faq-panel-4" role="region">
+            <p>BOCRA handles complaints relating to: mobile and fixed-line telephone services, internet and broadband services, broadcasting (TV and radio), postal services, and type approval of communications equipment. We cannot intervene in disputes that are purely commercial in nature or that fall outside our regulatory mandate.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq-panel-5">
+            <span>Can I submit a complaint anonymously?</span>
+            <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-panel" id="faq-panel-5" role="region">
+            <p>For formal complaints requiring investigation and resolution, your contact details are necessary so we can communicate with you about your case. However, you may submit anonymous tip-offs about regulatory violations or industry misconduct — these will be reviewed but cannot result in a direct remedy for the complainant.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location — Plot 50671, Fairgrounds, Gaborone"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin">
+            </iframe>
+          </div>
+          <p>Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="BOCRA on Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on X / Twitter" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on LinkedIn" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on YouTube" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="#">About BOCRA</a>
+          <a href="#">Board &amp; Management</a>
+          <a href="#">Mandate</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Regulation</h4>
+          <a href="#">Licensing</a>
+          <a href="#">Spectrum</a>
+          <a href="#">Type Approval</a>
+          <a href="#">Broadcasting</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="#">Publications</a>
+          <a href="#">Consultations</a>
+          <a href="#">Legislation</a>
+          <a href="#">Tenders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text">
+        &copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- ══ AI CHATBOT WIDGET ══ -->
+<div class="chatbot-bubble visible" id="chatBubble" role="dialog" aria-labelledby="chatbotTitle" aria-modal="false">
+  <div class="chatbot-header" id="chatbotTitle">
+    <div class="chatbot-header-left">
+      <div class="chatbot-avatar" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      </div>
+      <div>
+        <strong>BOCRA Assistant</strong>
+        <span class="chatbot-status">
+          <span class="chatbot-dot" aria-hidden="true"></span>
+          Online
+        </span>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:.3rem;">
+      <button class="chatbot-close-btn" id="chatMinimiseBtn" aria-label="Minimise chatbot">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+      <button class="chatbot-close-btn" id="chatCloseBtn" aria-label="Close chatbot">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="chatbot-messages" id="chatMessages" role="log" aria-live="polite" aria-label="Chat messages">
+    <div class="chat-msg chat-msg--bot">
+      <p>👋 Hello! I'm BOCRA's virtual assistant. I can help you with questions about our services, licensing, consumer complaints, and more.</p>
+      <p>What can I help you with today?</p>
+    </div>
+    <div class="chat-quick-replies" id="quickReplies">
+      <button class="quick-reply-btn" data-message="How do I lodge a complaint?">Lodge a complaint</button>
+      <button class="quick-reply-btn" data-message="What are BOCRA's office hours and contact details?">Contact details</button>
+      <button class="quick-reply-btn" data-message="How do I apply for a licence?">Apply for a licence</button>
+      <button class="quick-reply-btn" data-message="What services does BOCRA regulate?">BOCRA's mandate</button>
+      <button class="quick-reply-btn" data-message="What projects does BOCRA manage?">BOCRA projects</button>
+      <button class="quick-reply-btn" data-message="What documents are available on the BOCRA website?">Available documents</button>
+    </div>
+  </div>
+
+  <div class="chatbot-input-area">
+    <textarea
+      class="chatbot-input"
+      id="chatInput"
+      placeholder="Type your question…"
+      rows="1"
+      aria-label="Type your message to BOCRA assistant"
+      maxlength="500"></textarea>
+    <button class="chatbot-send-btn" id="chatSendBtn" aria-label="Send message">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <line x1="22" y1="2" x2="11" y2="13"/>
+        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<script src="main.js" defer></script>
+<script src="contact.js" defer></script>
+</body>
+</html>

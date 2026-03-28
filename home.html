@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>BOCRA – Botswana Communications Regulatory Authority</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+
+<!-- == TOP BAR == -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline: +267 316 9810">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +267 316 9810
+        </a>
+        <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@bocra.org.bw
+        </a>
+        </a>
+        <a href="#" aria-label="Office hours: Monday to Friday 07:30 to 16:30">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          <span data-i18n="office_hours">Mon-Fri: 07:30 - 16:30</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en" data-lang="en">English</button>
+          <button aria-pressed="false" lang="tn" data-lang="tn">Setswana</button>
+        </div>
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- == HEADER == -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <a href="Home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA logo" class="responsive-img">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#" class="active" aria-current="page" data-i18n="nav_home">Home</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_about">About</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="About.html" role="menuitem" data-i18n="nav_about_bocra">About BOCRA</a></li>
+            <li role="none"><a href="Board.html" role="menuitem" data-i18n="nav_board">Board &amp; Management</a></li>
+            <li role="none"><a href="careers.html" role="menuitem" data-i18n="nav_careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <a href="Projects.html" data-i18n="nav_projects">Projects</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_publications">Publications</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="documents.html" role="menuitem" data-i18n="nav_documents">Documents</a></li>
+        
+            <li role="none"><a href="telcostats.html" role="menuitem" data-i18n="nav_telecomms_stats">Telecomms Statistics</a></li>
+          </ul>
+        </div>
+
+        <a href="contact.html" data-i18n="nav_contact">Contact Us</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_tools">BOCRA Tools</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+            <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem" data-i18n="nav_qos">QOS Monitoring</a></li>
+          </ul>
+        </div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta" data-i18n="nav_customer_portal">Customer Portal</a>
+      </nav>
+
+      <button class="hamburger" id="mobileMenuBtn"
+              aria-expanded="false"
+              aria-controls="mobileNav"
+              aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="#" data-i18n="nav_home">Home</a>
+
+  <div class="mobile-nav-item">
+    <button class="mobile-nav-parent" aria-expanded="false">
+      <span data-i18n="nav_about">About</span>
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+        <polyline points="6 9 12 15 18 9"/>
+      </svg>
+    </button>
+    <ul class="mobile-nav-dropdown">
+      <li><a href="About.html" data-i18n="nav_about_bocra">About BOCRA</a></li>
+      <li><a href="Board.html" data-i18n="nav_board">Board &amp; Management</a></li>
+      <li><a href="" data-i18n="nav_careers">Careers</a></li>
+    </ul>
+  </div>
+
+  <a href="#" data-i18n="nav_projects">Projects</a>
+  <a href="#" data-i18n="nav_documents">Documents</a>
+  <a href="#" data-i18n="nav_complaints">Complaints</a>
+
+  <a href="contact.html" data-i18n="nav_contact">Contact Us</a>
+  <a href="#" data-i18n="nav_license_verification">License Verification</a>
+  <a href="#" data-i18n="nav_type_approval">Type Approval</a>
+</nav>
+
+<!-- == NOTIFICATION BANNER == -->
+<div class="notif-banner" role="alert" aria-live="polite" id="notifBanner">
+  <div class="container">
+    <div class="notif-inner">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+      <span>
+        <strong data-i18n="notif_title">Public Consultation:</strong>
+        <span data-i18n="notif_body"> Draft Electronic Communications Policy 2026 — Comment period closes 31 May 2026.</span>
+        <a href="#" data-i18n="notif_link">Submit your response</a>
+      </span>
+      <button class="notif-close" aria-label="Dismiss notification" data-dismiss="notifBanner">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- == SITE SEARCH RESULTS (populated by JS) == -->
+<div id="search-results" class="site-search-results-section" hidden aria-live="polite" aria-atomic="true">
+  <div class="container">
+    <div class="site-search-results-header">
+      <h2 class="site-search-results-title">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        Search Results for: <em id="searchResultsQuery"></em>
+      </h2>
+      <button id="searchResultsClose" class="site-search-results-close" aria-label="Close search results">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <p id="searchResultsCount" class="site-search-results-count"></p>
+    <ul id="searchResultsList" class="site-search-results-list" role="list"></ul>
+    <p id="searchResultsEmpty" class="site-search-results-empty" hidden>
+      No results found. Try different keywords or <a href="contact.html">contact us</a> for help.
+    </p>
+  </div>
+</div>
+
+<!-- == HERO == -->
+<main id="main">
+<section class="hero" aria-labelledby="heroHeading">
+  <div class="hero-flag" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <h1 id="heroHeading">
+          <span data-i18n="hero_title_line1">Regulating Communications</span><br>
+          <span data-i18n="hero_title_for">for a </span><em data-i18n="hero_title_em">Connected Botswana</em>
+        </h1>
+        <p data-i18n="hero_subtitle">Access BOCRA services in one place — no paperwork needed. Licensing, complaints, and regulatory services available online 24/7.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn-primary" role="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span data-i18n="hero_btn_portal">Consumer Portal</span>
+          </a>
+          <a href="#services" class="btn-outline" role="button">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 8 16 12 12 16"/><line x1="8" y1="12" x2="16" y2="12"/>
+            </svg>
+            <span data-i18n="hero_btn_services">Explore Services</span>
+          </a>
+        </div>
+        <div class="hero-stats" aria-label="BOCRA key statistics">
+          <div class="hero-stat">
+            <strong>40+</strong>
+            <span data-i18n="stat_operators">Licensed Operators</span>
+          </div>
+          <div class="hero-stat">
+            <strong>3.2M+</strong>
+            <span data-i18n="stat_subscribers">Subscribers Protected</span>
+          </div>
+          <div class="hero-stat">
+            <strong>24/7</strong>
+            <span data-i18n="stat_services">Online Services</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true" role="presentation">
+        <div class="hero-vis-title" data-i18n="hero_vis_title">Platform Services</div>
+        <div class="service-pills">
+          <div class="service-pill pill-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M9 12l2 2 4-4"/><path d="M21 12c0 4.97-4.03 9-9 9S3 16.97 3 12 7.03 3 12 3s9 4.03 9 9z"/>
+            </svg>
+            <span data-i18n="pill_type_approval">Type Approval</span>
+          </div>
+          <div class="service-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+              <rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>
+            </svg>
+            <span data-i18n="pill_license_check">License Check</span>
+          </div>
+          <div class="service-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+            <span data-i18n="pill_qos">QoS Monitor</span>
+          </div>
+          <div class="service-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+            </svg>
+            <span data-i18n="pill_statistics">Statistics</span>
+          </div>
+          <div class="service-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+            <span data-i18n="pill_bw_domain">.bw Domain</span>
+          </div>
+        </div>
+        <div class="status-card">
+          <div class="status-row">
+            <span><span class="status-dot dot-green"></span><span data-i18n="status_consumer_portal">Consumer Portal</span></span>
+            <span class="status-online" data-i18n="status_online">Online</span>
+          </div>
+          <div class="status-row">
+            <span><span class="status-dot dot-green"></span><span data-i18n="status_licensing">Licensing System</span></span>
+            <span class="status-online" data-i18n="status_online">Online</span>
+          </div>
+          <div class="status-row">
+            <span><span class="status-dot dot-green"></span><span data-i18n="status_complaints">Complaints Portal</span></span>
+            <span class="status-online" data-i18n="status_online">Online</span>
+          </div>
+          <div class="status-row">
+            <span><span class="status-dot dot-yellow"></span><span data-i18n="status_type_approval">Type Approval</span></span>
+            <span class="status-maint" data-i18n="status_maintenance">Maintenance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- == KEY FEATURES == -->
+<section class="features" aria-labelledby="featuresHeading">
+  <div class="container">
+    <div class="section-header centered">
+      <div class="section-label" data-i18n="features_label">Our Modules</div>
+      <h2 class="section-title" id="featuresHeading" data-i18n="features_title">Key Features &amp; Services</h2>
+      <p class="section-sub" data-i18n="features_sub">Everything you need to interact with BOCRA — from licensing to consumer protection — accessible online.</p>
+    </div>
+    <div class="features-grid" role="list">
+
+      <article class="feature-card" role="listitem">
+        <div class="feature-icon icon-navy" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <h3 data-i18n="feat1_title">Type Approval</h3>
+        <p data-i18n="feat1_body">Submit and track type approval applications for communications equipment for sale or use in Botswana.</p>
+        <a href="#" class="feature-link">
+          <span data-i18n="feat1_link">Apply Now</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </article>
+
+      <article class="feature-card" role="listitem">
+        <div class="feature-icon icon-green" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+          </svg>
+        </div>
+        <h3 data-i18n="feat2_title">License Verification</h3>
+        <p data-i18n="feat2_body">Instantly verify the validity and status of any BOCRA-issued licence using the licensee name or registration number.</p>
+        <a href="#" class="feature-link">
+          <span data-i18n="feat2_link">Verify Now</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </article>
+
+      <article class="feature-card" role="listitem">
+        <div class="feature-icon icon-yellow" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h3 data-i18n="feat3_title">Telecoms Statistics</h3>
+        <p data-i18n="feat3_body">Access quarterly market data, subscriber statistics, and sector performance reports for all regulated segments.</p>
+        <a href="#" class="feature-link">
+          <span data-i18n="feat3_link">View Data</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </article>
+
+      <article class="feature-card" role="listitem">
+        <div class="feature-icon icon-navy" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="3"/>
+            <path d="M22 12h-4M6 12H2M12 6V2M12 22v-4"/>
+          </svg>
+        </div>
+        <h3 data-i18n="feat4_title">QoS Monitoring</h3>
+        <p data-i18n="feat4_body">Real-time quality of service metrics for mobile, internet, and broadcasting services across Botswana.</p>
+        <a href="#" class="feature-link">
+          <span data-i18n="feat4_link">Monitor</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </article>
+
+      <article class="feature-card" role="listitem">
+        <div class="feature-icon icon-green" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3 data-i18n="feat5_title">Register .BW Domain</h3>
+        <p data-i18n="feat5_body">Register, transfer, or manage your .bw country-code top-level domain through the BOCRA domain registry portal.</p>
+        <a href="#" class="feature-link">
+          <span data-i18n="feat5_link">Register Domain</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </article>
+
+      <article class="feature-card" role="listitem">
+        <div class="feature-icon icon-yellow" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <h3 data-i18n="feat6_title">Consumer Portal</h3>
+        <p data-i18n="feat6_body">Lodge and track complaints, access tariff information, and protect your consumer rights as a communications user.</p>
+        <a href="#" class="feature-link">
+          <span data-i18n="feat6_link">Get Help</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- == HOW IT WORKS == -->
+<section class="how-it-works" aria-labelledby="howHeading">
+  <div class="container">
+    <div class="section-header centered">
+      <div class="section-label" data-i18n="how_label">Simplified Process</div>
+      <h2 class="section-title" id="howHeading" data-i18n="how_title">How It Works</h2>
+      <p class="section-sub" data-i18n="how_sub">Access BOCRA services in a few simple steps — no physical visits, no middlemen.</p>
+    </div>
+    <div class="steps-grid" role="list">
+      <div class="step-item" role="listitem">
+        <div class="step-num step-num-active" aria-hidden="true">1</div>
+        <h3 data-i18n="step1_title">Register</h3>
+        <p data-i18n="step1_body">Go to "Customer Portal" and put your required information</p>
+      </div>
+      <div class="step-item" role="listitem">
+        <div class="step-num" aria-hidden="true">2</div>
+        <h3 data-i18n="step2_title">Consent Capture</h3>
+        <p data-i18n="step2_body">Review and provide explicit informed consent for the use of your data in accordance with the Data Protection Act.</p>
+      </div>
+      <div class="step-item" role="listitem">
+        <div class="step-num" aria-hidden="true">3</div>
+        <h3 data-i18n="step3_title">Apply or Track</h3>
+        <p data-i18n="step3_body">Submit a new licence application, check the status of a pending application, or register a .bw domain name.</p>
+      </div>
+      <div class="step-item" role="listitem">
+        <div class="step-num" aria-hidden="true">4</div>
+        <h3 data-i18n="step4_title">Access Services</h3>
+        <p data-i18n="step4_body">Receive decisions, download certificates, and manage your regulatory obligations — directly, without intermediaries.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- == SERVICES == -->
+<section class="services" id="services" aria-labelledby="servicesHeading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label" data-i18n="services_label">Regulated Sectors</div>
+      <h2 class="section-title" id="servicesHeading" data-i18n="services_title">Services We Regulate</h2>
+      <p class="section-sub" data-i18n="services_sub">BOCRA regulates four primary sectors of Botswana's communications landscape.</p>
+    </div>
+    <div class="services-grid" role="list">
+
+      <article class="service-card" role="listitem">
+        <div class="service-icon-wrap svc-icon-navy" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0A2540" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="svc1_title">Internet Services</h3>
+          <p data-i18n="svc1_body">Regulation of internet service providers, broadband infrastructure, net neutrality enforcement, and digital access policy to bridge the connectivity divide.</p>
+          <button class="btn-proceed" aria-label="Proceed to Internet Services">
+            <span data-i18n="svc_proceed">Proceed</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="service-card" role="listitem">
+        <div class="service-icon-wrap svc-icon-green" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1A7A4A" stroke-width="2">
+            <rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="svc2_title">Broadcasting</h3>
+          <p data-i18n="svc2_body">Regulation of television and radio broadcasters, content standards enforcement, frequency spectrum management, and broadcast licensing for public and private entities.</p>
+          <button class="btn-proceed" aria-label="Proceed to Broadcasting Services">
+            <span data-i18n="svc_proceed">Proceed</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="service-card" role="listitem">
+        <div class="service-icon-wrap svc-icon-yellow" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B87400" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><path d="M9 3v18"/>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="svc3_title">Postal Services</h3>
+          <p data-i18n="svc3_body">Oversight of Botswana Post and licensed courier operators, ensuring universal service obligations, fair rates, and reliable postal infrastructure across the country.</p>
+          <button class="btn-proceed" aria-label="Proceed to Postal Services">
+            <span data-i18n="svc_proceed">Proceed</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </article>
+
+      <article class="service-card" role="listitem">
+        <div class="service-icon-wrap svc-icon-red" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#C0392B" stroke-width="2">
+            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/>
+          </svg>
+        </div>
+        <div>
+          <h3 data-i18n="svc4_title">Telecommunications</h3>
+          <p data-i18n="svc4_body">Mobile and fixed-line operator licensing, tariff regulation, spectrum management, interconnection, quality of service monitoring and consumer protection enforcement.</p>
+          <button class="btn-proceed" aria-label="Proceed to Telecommunications Services">
+            <span data-i18n="svc_proceed">Proceed</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- == TECHNOLOGY & SECURITY == -->
+<section class="tech-section" aria-labelledby="techHeading">
+  <div class="container">
+    <div class="section-header centered">
+      <div class="section-label" data-i18n="tech_label">Platform Infrastructure</div>
+      <h2 class="section-title" id="techHeading" data-i18n="tech_title">Technology &amp; Security Standards</h2>
+      <p class="section-sub" data-i18n="tech_sub">Built on enterprise-grade security architecture to protect citizen data and ensure platform integrity.</p>
+    </div>
+    <div class="tech-grid" role="list">
+      <div class="tech-item" role="listitem">
+        <div class="tech-item-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3 data-i18n="tech1_title">UIDAI-Compliant Verification</h3>
+        <p data-i18n="tech1_body">Identity verification aligned with global UIDAI standards, ensuring accurate and consent-based digital identity authentication.</p>
+      </div>
+      <div class="tech-item" role="listitem">
+        <div class="tech-item-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg></div>
+        <h3 data-i18n="tech2_title">APISetu &amp; DigiLocker Integration</h3>
+        <p data-i18n="tech2_body">Seamless integration with national digital infrastructure for document verification and credential exchange across services.</p>
+      </div>
+      <div class="tech-item" role="listitem">
+        <div class="tech-item-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <h3 data-i18n="tech3_title">FIDO2 / WebAuthn Device Attestation</h3>
+        <p data-i18n="tech3_body">Passwordless strong authentication using hardware-backed cryptographic keys, eliminating credential theft risks entirely.</p>
+      </div>
+      <div class="tech-item" role="listitem">
+        <div class="tech-item-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+        <h3 data-i18n="tech4_title">AES-256 + TLS 1.3 Encryption</h3>
+        <p data-i18n="tech4_body">All data at rest and in transit encrypted using current government-grade AES-256 and TLS 1.3 cryptographic standards.</p>
+      </div>
+      <div class="tech-item" role="listitem">
+        <div class="tech-item-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <h3 data-i18n="tech5_title">Immutable Audit Logs</h3>
+        <p data-i18n="tech5_body">Ledger-based immutable audit trail for all regulatory transactions, ensuring full accountability and tamper-evidence.</p>
+      </div>
+      <div class="tech-item" role="listitem">
+        <div class="tech-item-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
+        <h3 data-i18n="tech6_title">HSM / KMS Key Management</h3>
+        <p data-i18n="tech6_body">Hardware Security Modules and Key Management Systems ensure cryptographic keys are generated, stored, and rotated securely.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- == COMPLIANCE == -->
+<section class="compliance" aria-labelledby="complianceHeading">
+  <div class="container">
+    <div class="section-header centered">
+      <div class="section-label" data-i18n="comp_label">Regulatory Alignment</div>
+      <h2 class="section-title" id="complianceHeading" data-i18n="comp_title">Compliance &amp; Policy Framework</h2>
+      <p class="section-sub" data-i18n="comp_sub">BOCRA's digital platform is built and operated in full conformance with applicable law, policy, and best practice standards.</p>
+    </div>
+    <div class="compliance-grid" role="list">
+      <div class="compliance-card" role="listitem">
+        <div class="tag" data-i18n="comp1_tag">Data Protection</div>
+        <h3 data-i18n="comp1_title">Botswana Data Protection Act</h3>
+        <p data-i18n="comp1_body">Full alignment with the Data Protection Act (Cap. 65:06), including lawful basis for processing and data subject rights.</p>
+      </div>
+      <div class="compliance-card" role="listitem">
+        <div class="tag" data-i18n="comp2_tag">Authentication</div>
+        <h3 data-i18n="comp2_title">UIDAI Device &amp; Auth Guidelines</h3>
+        <p data-i18n="comp2_body">Device binding and identity authentication practices conform to UIDAI-issued guidelines for government digital services.</p>
+      </div>
+      <div class="compliance-card" role="listitem">
+        <div class="tag" data-i18n="comp3_tag">Accessibility</div>
+        <h3 data-i18n="comp3_title">WCAG 2.1 Standards</h3>
+        <p data-i18n="comp3_body">Platform achieves Level AA conformance with WCAG 2.1 to ensure access for all users including persons with disabilities.</p>
+      </div>
+      <div class="compliance-card" role="listitem">
+        <div class="tag" data-i18n="comp4_tag">Digital Infrastructure</div>
+        <h3 data-i18n="comp4_title">Public Digital Infrastructure</h3>
+        <p data-i18n="comp4_body">Built on open public digital infrastructure principles: interoperability, inclusion, and reusability for citizen benefit.</p>
+      </div>
+      <div class="compliance-card" role="listitem">
+        <div class="tag" data-i18n="comp5_tag">Information Security</div>
+        <h3 data-i18n="comp5_title">ISO 27001 Best Practices</h3>
+        <p data-i18n="comp5_body">Information security management aligned with ISO/IEC 27001 framework, covering risk management, controls, and auditing.</p>
+      </div>
+      <div class="compliance-card" role="listitem">
+        <div class="tag" data-i18n="comp6_tag">Credentials</div>
+        <h3 data-i18n="comp6_title">W3C Verifiable Credentials</h3>
+        <p data-i18n="comp6_body">Digital credentials issued by BOCRA conform to the W3C Verifiable Credentials Data Model standard for interoperability.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- == FAQ == -->
+<section class="faq-section" aria-labelledby="faqHeading">
+  <div class="container">
+    <div class="faq-cols">
+      <div class="faq-sidebar">
+        <div class="section-label" data-i18n="faq_label">Help Centre</div>
+        <h2 id="faqHeading" data-i18n="faq_title">Frequently Asked Questions</h2>
+        <p data-i18n="faq_sub">Find answers to common questions about BOCRA services, licensing, and your rights as a communications consumer.</p>
+        <nav class="faq-cats" aria-label="FAQ categories">
+          <button class="faq-cat-btn active" data-i18n="faq_cat_all">All Questions</button>
+          <button class="faq-cat-btn" data-i18n="faq_cat_identity">Identity &amp; Verification</button>
+          <button class="faq-cat-btn" data-i18n="faq_cat_licensing">Licensing</button>
+          <button class="faq-cat-btn" data-i18n="faq_cat_security">Security &amp; Privacy</button>
+          <button class="faq-cat-btn" data-i18n="faq_cat_consumer">Consumer Rights</button>
+          <button class="faq-cat-btn" data-i18n="faq_cat_tech">Technical Support</button>
+        </nav>
+      </div>
+      <div class="faq-list" role="list">
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="true" aria-controls="faq1">
+            <span data-i18n="faq1_q">What documents are required to apply for a licence?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a open" id="faq1" role="region">
+            <p data-i18n="faq1_a">Requirements vary by licence type. Generally, you will need a valid Omang (for individuals) or Certificate of Incorporation (for companies), proof of registered address, and completed application forms. Specific requirements are listed on each licence type's application page.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq2">
+            <span data-i18n="faq2_q">How long does the licence application process take?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a" id="faq2" role="region">
+            <p data-i18n="faq2_a">Processing timelines depend on the licence category. Routine applications are typically processed within 30 working days of receipt of a complete application. Complex licences requiring spectrum assignments may take up to 90 days. You can track your application status online at any time.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq3">
+            <span data-i18n="faq3_q">How is my personal data protected on this platform?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a" id="faq3" role="region">
+            <p data-i18n="faq3_a">BOCRA processes all personal data in accordance with the Botswana Data Protection Act. Data is encrypted at rest and in transit using AES-256 and TLS 1.3. Your data is never sold to third parties. You have the right to access, correct, and request deletion of your data at any time.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq4">
+            <span data-i18n="faq4_q">What is Type Approval and does my device need it?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a" id="faq4" role="region">
+            <p data-i18n="faq4_a">Type Approval is mandatory for any communications equipment sold or used commercially in Botswana. It confirms the device meets technical standards that prevent network interference. Individuals importing personal devices for private use may be exempt — contact BOCRA for guidance on your specific case.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq5">
+            <span data-i18n="faq5_q">How do I file a complaint against a service provider?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a" id="faq5" role="region">
+            <p data-i18n="faq5_a">First attempt to resolve the issue directly with the service provider. If unresolved after 30 days, submit a complaint via the BOCRA Consumer Portal or the Grievance form below. Provide your contract details, previous complaint reference, and supporting evidence. BOCRA will acknowledge within 3 working days.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" role="listitem">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq6">
+            <span data-i18n="faq6_q">What are my rights as a communications consumer?</span>
+            <svg class="faq-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-a" id="faq6" role="region">
+            <p data-i18n="faq6_a">As a consumer, you have the right to: clear and transparent pricing, quality of service as advertised, fair and reasonable contract terms, effective dispute resolution, number portability, and protection from unfair commercial practices. The Communications Regulatory Authority Act sets minimum standards all operators must meet.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- == CONTACT == -->
+<section class="contact-section" aria-labelledby="contactHeading">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label" data-i18n="contact_label">Get In Touch</div>
+      <h2 class="section-title" id="contactHeading" data-i18n="contact_title">Contact &amp; Support</h2>
+      <p class="section-sub" data-i18n="contact_sub">Reach BOCRA through any of our official channels or submit a grievance online.</p>
+    </div>
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h3 data-i18n="contact_details_title">Official Contact Details</h3>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div><strong data-i18n="contact_helpline">Helpline</strong><span>+267 316 9810</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div><strong data-i18n="contact_email">Email</strong><span><a href="/cdn-cgi/l/email-protection#aac3c4ccc5eac8c5c9d8cb84c5d8cd84c8dd"><span class="__cf_email__" data-cfemail="fd94939b92bd9f929e8f9cd3928f9ad39f8a">[email&#160;protected]</span></a></span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div><strong data-i18n="contact_address">Physical Address</strong><span data-i18n="contact_address_val">Plot 50671, Fairgrounds, Gaborone, Botswana</span></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <div><strong data-i18n="contact_web">Web</strong><span>www.bocra.org.bw</span></div>
+          </div>
+        </div>
+
+        <h3 data-i18n="resources_title">Helpful Resources</h3>
+        <nav class="resource-list" aria-label="Helpful resources">
+          <a href="#">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span data-i18n="res1">Consumer Protection Guidelines</span>
+          </a>
+          <a href="#">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span data-i18n="res2">Help Centre &amp; Knowledge Base</span>
+          </a>
+          <a href="#">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span data-i18n="res3">BOCRA Staff Mail Portal</span>
+          </a>
+          <a href="#">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            <span data-i18n="res4">Regulatory Publications &amp; Tariffs</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="grievance-form" role="form" aria-labelledby="grievanceHeading">
+        <h3 id="grievanceHeading" data-i18n="form_title">Submit a Grievance</h3>
+        <form id="grievanceForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname" data-i18n="form_fname">First Name</label>
+              <input type="text" id="fname" name="fname" autocomplete="given-name" required placeholder="e.g. Kefilwe" maxlength="80">
+            </div>
+            <div class="form-group">
+              <label for="lname" data-i18n="form_lname">Surname</label>
+              <input type="text" id="lname" name="lname" autocomplete="family-name" required placeholder="e.g. Moagi" maxlength="80">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="form_email">Email Address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="your@email.com" maxlength="254">
+          </div>
+          <div class="form-group">
+            <label for="phone" data-i18n="form_phone">Contact Number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+267 7X XXX XXX" maxlength="20">
+          </div>
+          <div class="form-group">
+            <label for="sector" data-i18n="form_sector">Relevant Sector</label>
+            <select id="sector" name="sector">
+              <option value="" data-i18n="form_sector_placeholder">Select a sector...</option>
+              <option value="telecommunications" data-i18n="form_sector_telecom">Telecommunications</option>
+              <option value="internet" data-i18n="form_sector_internet">Internet Services</option>
+              <option value="broadcasting" data-i18n="form_sector_broadcast">Broadcasting</option>
+              <option value="postal" data-i18n="form_sector_postal">Postal Services</option>
+              <option value="other" data-i18n="form_sector_other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="complaint" data-i18n="form_complaint">Complaint Details</label>
+            <textarea id="complaint" name="complaint" rows="4" required maxlength="2000"
+                      data-i18n-placeholder="form_complaint_placeholder"
+                      placeholder="Describe your issue clearly, including any reference numbers from the service provider..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+            <span data-i18n="form_submit">Submit Grievance</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- == FOOTER == -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin">
+            </iframe>
+          </div>
+          <p data-i18n="footer_brand_text">Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="BOCRA on Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on X / Twitter" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on LinkedIn" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on YouTube" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer_about_heading">About</h4>
+          <a href="#" data-i18n="nav_about_bocra">About BOCRA</a>
+          <a href="#" data-i18n="nav_board">Board &amp; Management</a>
+          <a href="#" data-i18n="footer_mandate">Mandate</a>
+          <a href="#" data-i18n="nav_careers">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_regulation_heading">Regulation</h4>
+          <a href="#" data-i18n="footer_licensing">Licensing</a>
+          <a href="#" data-i18n="footer_spectrum">Spectrum</a>
+          <a href="#" data-i18n="nav_type_approval">Type Approval</a>
+          <a href="#" data-i18n="svc2_title">Broadcasting</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_resources_heading">Resources</h4>
+          <a href="#" data-i18n="nav_publications">Publications</a>
+          <a href="#" data-i18n="footer_consultations">Consultations</a>
+          <a href="#" data-i18n="footer_legislation">Legislation</a>
+          <a href="#" data-i18n="footer_tenders">Tenders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text" data-i18n="footer_copyright">
+        &copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- AI Chatbot Widget -->
+<div class="chatbot-bubble" id="chatBubble" role="status" aria-live="polite">
+  <strong class="chatbot-title" data-i18n="chat_title">BOCRA Assistant</strong>
+  <span data-i18n="chat_body">How can I help you today? Ask about licences, complaints, or any BOCRA service.</span>
+</div>
+<button class="chatbot-btn" id="chatBtn" aria-label="Open BOCRA AI Assistant" aria-expanded="false">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</button>
+
+<script src="main.js" defer></script>
+</body>
+</html>

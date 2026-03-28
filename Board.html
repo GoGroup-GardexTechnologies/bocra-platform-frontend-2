@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Board &amp; Management – Botswana Communications Regulatory Authority</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- ══ TOP BAR ══ -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +267 316 9810
+        </a>
+        <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          Mon–Fri: 07:30 – 16:30
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en">English</button>
+          <button aria-pressed="false" lang="tn">Setswana</button>
+        </div>
+
+        <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HEADER ══ -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <a href="Home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA logo" class="responsive-img">
+      </a>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="Home.html">Home</a>
+
+        <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+    About
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none" 
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="About.html" role="menuitem">About BOCRA</a></li>
+    <li role="none"><a href="Board.html" role="menuitem" aria-current="page">Board &amp; Management</a></li>
+    <li role="none"><a href="careers.html" role="menuitem">Careers</a></li>
+  </ul>
+</div>
+       
+        <a href="Projects.html">Projects</a>
+
+              <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   Publications
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="documents.html" role="menuitem">Documents</a></li>
+   
+    <li role="none"><a href="telcostats.html" role="menuitem">Telecomms Statistics</a></li>
+  </ul>
+</div>
+
+        <a href="contact.html">Contact Us</a>
+
+               <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   BOCRA Tools
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+    <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem">QOS Monitoring</a></li>
+    
+  </ul>
+</div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta">Customer Portal</a>
+      </nav>
+      <button class="hamburger" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+  <a href="#">Home</a>
+
+  <div class="mobile-nav-item">
+  <button class="mobile-nav-parent" aria-expanded="false">
+    About
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </button>
+  <ul class="mobile-nav-dropdown">
+    <li><a href="About.html">About BOCRA</a></li>
+    <li><a href="">Careers</a></li>
+  </ul>
+</div>
+
+  <a href="#">Projects</a>
+
+   <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   Publications
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="" role="menuitem">Documents</a></li>
+    
+  </ul>
+</div>
+  
+  <a href="contact.html">Contact Us</a>
+
+      <div class="nav-item">
+  <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+   BOCRA Tools
+    <svg width="10" height="10" viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"/>
+    </svg>
+  </a>
+  <ul class="nav-dropdown" role="menu">
+    <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+    <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem">QOS Monitoring</a></li>
+    <li role="none"><a href="" role="menuitem">Telecomms Statistics</a></li>
+  </ul>
+</div>
+
+  <a href="#">Type Approval</a>
+</nav>
+
+<main id="main">
+
+<!-- ══ HERO ══ -->
+<section class="bm-hero" aria-labelledby="bmHeroH1">
+  <div class="bm-hero-canvas" aria-hidden="true">
+    <div class="bm-hero-geo bm-hero-geo-1"></div>
+    <div class="bm-hero-geo bm-hero-geo-2"></div>
+    <div class="bm-hero-geo bm-hero-geo-3"></div>
+  </div>
+  <div class="container">
+    <div class="bm-hero-content">
+      <ol class="breadcrumb-nav" aria-label="Breadcrumb">
+        <li><a href="Home.html">Home</a></li>
+        <li class="sep" aria-hidden="true">/</li>
+        <li><a href="About.html">About</a></li>
+        <li class="sep" aria-hidden="true">/</li>
+        <li class="current" aria-current="page">Board &amp; Management</li>
+      </ol>
+      <div class="ab-eyebrow">
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+        Governance &amp; Leadership
+      </div>
+      <h1 id="bmHeroH1">The People<br>Guiding <em>BOCRA</em></h1>
+      <p class="bm-hero-lead">Our Board of Directors provides strategic oversight and governance, while our Executive Management team drives day-to-day operations — together steering Botswana's communications sector forward.</p>
+      <div class="bm-hero-tabs" role="list" aria-label="Page sections">
+        <a href="#board-section" class="bm-tab-pill active">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          Board of Directors
+        </a>
+        <a href="#exec-section" class="bm-tab-pill">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Executive Management
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="bm-hero-stripe" aria-hidden="true"></div>
+</section>
+
+<!-- ══ BOARD OF DIRECTORS ══ -->
+<section class="bm-board" id="board-section" aria-labelledby="bmBoardH2">
+  <div class="container">
+
+    <header class="bm-section-header">
+      <div class="bm-section-badge teal">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        Governance
+      </div>
+      <h2 id="bmBoardH2">Board of Directors</h2>
+      <p>The Board consists of seven non-executive members and two Ex-Officio members, appointed by the Minister responsible for Communications in terms of the CRA Act, 2012.</p>
+    </header>
+
+    <!-- Chairperson feature card -->
+    <div class="bm-chair-wrap">
+      <article class="bm-chair-card" aria-label="Board Chairperson">
+        <div class="bm-chair-photo-col">
+          <!-- TO INSERT PHOTO: replace src="" with the image path and remove style="display:none;" from img, then delete the placeholder div -->
+          <div class="bm-circle-xl" aria-label="Photo of Dr. Oekansio Basuti">
+            <img src="" alt="Dr. Oekansio Basuti" style="display:none;">
+            <div class="bm-circle-placeholder" aria-hidden="true">
+              <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+          </div>
+          <div class="bm-chair-badge">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            Chairperson
+          </div>
+        </div>
+        <div class="bm-chair-body">
+          <h3>Dr. Oekansio Basuti, PhD</h3>
+          <p class="bm-chair-title-sub">Board Chairperson · Botswana International University of Science &amp; Technology</p>
+          <p>Dr. Oekansio Basuti is a Professional Electronic and Senior Member of the Institute of Electrical and Electronic Engineers. He is currently the Head at the Department of Electrical and Communications Systems Engineering at the Botswana International University of Science and Technology (BIUST). His research interests include Satellite Communications, Digital Signal Processing, and Artificial Intelligence (AI).</p>
+          <p>He serves as leader of the Signal Processing, Networks, and Systems Research (SPANS) group and has previously served as a Telecommunications Engineer with the Civil Aviation Authority of Botswana (CAAB) and as both Chairperson and Vice-Chairperson of the IEEE Botswana Sub-section. Dr. Basuti holds a PhD in Electronics and Information Engineering from Loughborough University, United Kingdom.</p>
+          <div class="bm-chair-tags" aria-label="Areas of expertise">
+            <span>Satellite Communications</span>
+            <span>Digital Signal Processing</span>
+            <span>AI</span>
+            <span>IEEE Senior Member</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Board members grid -->
+    <div class="bm-members-grid" role="list">
+
+      <article class="bm-member-card" role="listitem">
+        <!-- TO INSERT PHOTO: replace src="" with the image path and remove style="display:none;" from img, then delete the placeholder div -->
+        <div class="bm-circle-md" aria-label="Photo of Mr. Mpalo Pusamane">
+          <img src="" alt="Mr. Mpalo Pusamane" style="display:none;">
+          <div class="bm-circle-placeholder" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-member-role-tag teal">Vice Chairperson</div>
+        <h3>Mr. Mpalo Pusamane</h3>
+        <p>A dynamic executive with over 25 years of cross-functional experience in telecommunications, project management, market intelligence, and commercial leadership. Currently serving as Commercial Director at Coca-Cola Beverages Botswana.</p>
+      </article>
+
+      <article class="bm-member-card" role="listitem">
+        <div class="bm-circle-md" aria-label="Photo of Ms. Morris Phuthego">
+          <img src="" alt="Ms. Morris Phuthego" style="display:none;">
+          <div class="bm-circle-placeholder" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-member-role-tag green">Board Member</div>
+        <h3>Ms. Morris Phuthego</h3>
+        <p>An experienced Business development, trade and investment expert holding a Master of Science in Economics from the University of Maastricht, with over 25 years of executive experience across investment, trade and business development.</p>
+      </article>
+
+      <article class="bm-member-card" role="listitem">
+        <div class="bm-circle-md" aria-label="Photo of Ms. Alla Dingalo Seleka">
+          <img src="" alt="Ms. Alla Dingalo Seleka" style="display:none;">
+          <div class="bm-circle-placeholder" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-member-role-tag yellow">Board Member</div>
+        <h3>Ms. Alla Dingalo Seleka</h3>
+        <p>A distinguished finance professional with over two decades of senior leadership in public financial management and fiscal governance. Fellow of ACCA-UK and the Botswana Institute of Public Finance and Accountancy.</p>
+      </article>
+
+      <article class="bm-member-card" role="listitem">
+        <div class="bm-circle-md" aria-label="Photo of Ms. Lalegang George">
+          <img src="" alt="Ms. Lalegang George" style="display:none;">
+          <div class="bm-circle-placeholder" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-member-role-tag red">Board Member</div>
+        <h3>Ms. Lalegang George</h3>
+        <p>A Partner at AMAMO and attorney admitted to the High Courts of Botswana, with extensive experience in commercial law, data protection, compliance and governance. Expert in GDPR and Botswana data protection legislation.</p>
+      </article>
+
+      <article class="bm-member-card" role="listitem">
+        <div class="bm-circle-md" aria-label="Photo of Mr. Ronaldngaha CHRP">
+          <img src="" alt="Mr. Ronaldngaha CHRP" style="display:none;">
+          <div class="bm-circle-placeholder" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-member-role-tag teal">Board Member</div>
+        <h3>Mr. Ronaldngaha CHRP</h3>
+        <p>A seasoned Human Capital leader with over 20 years of experience in HR, Organisational Development, Employment Relations, and Change Transformation. Certified Professional Business Coach (PCC) and OD Certified Consultant.</p>
+      </article>
+
+      <article class="bm-member-card" role="listitem">
+        <div class="bm-circle-md" aria-label="Photo of Dr. Kennedy Rampeta">
+          <img src="" alt="Dr. Kennedy Rampeta" style="display:none;">
+          <div class="bm-circle-placeholder" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-member-role-tag green">Board Member</div>
+        <h3>Dr. Kennedy Rampeta</h3>
+        <p>A Media and Communications practitioner holding a PhD from RMIT University, Melbourne. Senior executive skilled in strategic planning, content management, and media productions. Currently a lecturer at the University of Botswana.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ EXECUTIVE MANAGEMENT ══ -->
+<section class="bm-exec" id="exec-section" aria-labelledby="bmExecH2">
+  <div class="bm-exec-bg-deco" aria-hidden="true"></div>
+  <div class="container">
+
+    <header class="bm-section-header light">
+      <div class="bm-section-badge yellow">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Leadership
+      </div>
+      <h2 id="bmExecH2">Executive Management</h2>
+      <p>The executive team responsible for day-to-day management and operations of BOCRA.</p>
+    </header>
+
+    <!-- CEO feature -->
+    <div class="bm-ceo-row">
+      <article class="bm-ceo-card" aria-label="Chief Executive">
+        <!-- TO INSERT PHOTO: replace src="" with the image path and remove style="display:none;" from img, then delete the placeholder div -->
+        <div class="bm-circle-ceo" aria-label="Photo of Mr. Martin Mokgware">
+          <img src="" alt="Mr. Martin Mokgware" style="display:none;">
+          <div class="bm-circle-placeholder ceo" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <div class="bm-ceo-label">Chief Executive</div>
+        <h3 class="bm-ceo-name">Mr. Martin Mokgware</h3>
+        <div class="bm-ceo-divider" aria-hidden="true"></div>
+      </article>
+    </div>
+
+    <!-- Directors grid -->
+    <div class="bm-directors-grid" role="list">
+
+      <article class="bm-director-card" role="listitem">
+        <!-- TO INSERT PHOTO: replace src="" with the image path and remove style="display:none;" from img, then delete the placeholder div -->
+        <div class="bm-circle-sm" aria-label="Photo of Mr. Murphy Setshwane">
+          <img src="" alt="Mr. Murphy Setshwane" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Mr. Murphy Setshwane</h3>
+        <p>Director Business Development</p>
+      </article>
+
+      <article class="bm-director-card" role="listitem">
+        <div class="bm-circle-sm" aria-label="Photo of Mr. Peter Tladinyane">
+          <img src="" alt="Mr. Peter Tladinyane" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Mr. Peter Tladinyane</h3>
+        <p>Director Corporate Services</p>
+      </article>
+
+      <article class="bm-director-card" role="listitem">
+        <div class="bm-circle-sm" aria-label="Photo of Ms. Bonny Mine">
+          <img src="" alt="Ms. Bonny Mine" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Ms. Bonny Mine</h3>
+        <p>Director Finance</p>
+      </article>
+
+      <article class="bm-director-card" role="listitem">
+        <div class="bm-circle-sm" aria-label="Photo of Mr. Bathopi Luke">
+          <img src="" alt="Mr. Bathopi Luke" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Mr. Bathopi Luke</h3>
+        <p>Director Technical Services</p>
+      </article>
+
+      <article class="bm-director-card" role="listitem">
+        <div class="bm-circle-sm" aria-label="Photo of Ms. Tebogo Mmoshe">
+          <img src="" alt="Ms. Tebogo Mmoshe" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Ms. Tebogo Mmoshe</h3>
+        <p>Director of Licensing</p>
+      </article>
+
+      <article class="bm-director-card" role="listitem">
+        <div class="bm-circle-sm" aria-label="Photo of Ms. Maitseo Ratladi">
+          <img src="" alt="Ms. Maitseo Ratladi" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Ms. Maitseo Ratladi</h3>
+        <p>Director Broadband &amp; Universal Service</p>
+      </article>
+
+      <article class="bm-director-card" role="listitem">
+        <div class="bm-circle-sm" aria-label="Photo of Ms. Joyce Isa-Molwane">
+          <img src="" alt="Ms. Joyce Isa-Molwane" style="display:none;">
+          <div class="bm-circle-placeholder sm" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+        </div>
+        <h3>Ms. Joyce Isa-Molwane</h3>
+        <p>Director Legal, Compliance &amp; Board Secretary</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ══ -->
+<section class="ab-cta" aria-label="Call to action">
+  <div class="container">
+    <div class="ab-cta-inner">
+      <div>
+        <h2>Ready to interact with BOCRA?</h2>
+        <p>Licensing, complaints, and regulatory services — all online, 24/7.</p>
+      </div>
+      <div class="ab-cta-btns">
+        <a href="https://portal.bocrahackathon.site/login" class="ab-btn-yellow" role="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Customer Portal
+        </a>
+        <a href="#" class="ab-btn-ghost" role="button">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Contact Us
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin"></iframe>
+          </div>
+          <p>Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="social-link" aria-label="X / Twitter" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2"/></svg></a>
+            <a href="#" class="social-link" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+            <a href="#" class="social-link" aria-label="YouTube" rel="noopener noreferrer" target="_blank"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>About</h4><a href="About.html">About BOCRA</a><a href="Board.html">Board &amp; Management</a><a href="#">Mandate</a><a href="#">Careers</a></div>
+        <div class="footer-col"><h4>Regulation</h4><a href="#">Licensing</a><a href="#">Spectrum</a><a href="#">Type Approval</a><a href="#">Broadcasting</a></div>
+        <div class="footer-col"><h4>Resources</h4><a href="#">Publications</a><a href="#">Consultations</a><a href="#">Legislation</a><a href="#">Tenders</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text">&copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta http-equiv="Content-Security-Policy"
+        content="
+          default-src 'self';
+          script-src  'self';
+          style-src   'self' https://fonts.googleapis.com;
+          font-src    'self' https://fonts.gstatic.com;
+          img-src     'self' data:;
+          frame-src   https://www.openstreetmap.org;
+          connect-src 'self';
+          object-src  'none';
+          base-uri    'self';
+          form-action 'self';
+          upgrade-insecure-requests;
+        ">
+
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Documents &amp; Legislation – BOCRA | Botswana Communications Regulatory Authority</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- == TOP BAR == -->
+<div class="topbar" role="banner">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+26731698100" aria-label="Call BOCRA helpline">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.14 14a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.09 3.18h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 10.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          +267 316 9810
+        </a>
+        <a href="mailto:info@bocra.org.bw" aria-label="Email BOCRA">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          info@bocra.org.bw
+        </a>
+        <a href="#" aria-label="Office hours">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+          </svg>
+          Mon-Fri: 07:30 – 16:30
+        </a>
+      </div>
+      <div class="topbar-right">
+        <div class="lang-toggle" role="group" aria-label="Language selection">
+          <button class="active" aria-pressed="true" lang="en" data-lang="en">English</button>
+          <button aria-pressed="false" lang="tn" data-lang="tn">Setswana</button>
+        </div>
+
+       <div class="topbar-search" role="search" aria-label="Site search">
+          <form id="topbarSearchForm" action="#search-results" method="get" autocomplete="off" novalidate>
+            <label for="topbarSearchInput" class="sr-only">Search BOCRA</label>
+            <div class="topbar-search-wrap">
+              <svg class="topbar-search-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input
+                id="topbarSearchInput"
+                name="q"
+                type="search"
+                class="topbar-search-input"
+                placeholder="Search BOCRA…"
+                maxlength="120"
+                spellcheck="false"
+                autocorrect="off"
+                autocapitalize="off"
+                aria-label="Search BOCRA site"
+                aria-autocomplete="list"
+                aria-controls="topbarSearchResults"
+                aria-expanded="false"
+              >
+              <button type="submit" class="topbar-search-btn" aria-label="Submit search">
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <polyline points="9 18 15 12 9 6"/>
+                </svg>
+              </button>
+            </div>
+          </form>
+          <!-- Live search results dropdown -->
+          <ul id="topbarSearchResults"
+              class="topbar-search-results"
+              role="listbox"
+              aria-label="Search suggestions"
+              hidden></ul>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- == HEADER == -->
+<header class="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+
+      <a href="home.html" aria-label="BOCRA Home">
+        <img src="bocra logo2.png" alt="BOCRA logo" class="responsive-img">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="home.html" data-i18n="nav_home">Home</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span data-i18n="nav_about">About</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="About.html" role="menuitem">About BOCRA</a></li>
+            <li role="none"><a href="Board.html" role="menuitem">Board &amp; Management</a></li>
+            <li role="none"><a href="careers.html" role="menuitem">Careers</a></li>
+          </ul>
+        </div>
+
+        <a href="Projects.html">Projects</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent active" aria-haspopup="true" aria-expanded="false" aria-current="page">
+            <span data-i18n="nav_publications">Publications</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="documents.html" role="menuitem" aria-current="page">Documents</a></li>
+           
+            <li role="none"><a href="telcostats.html" role="menuitem">Telecomms Statistics</a></li>
+          </ul>
+        </div>
+
+        <a href="contact.html">Contact Us</a>
+
+        <div class="nav-item">
+          <a href="#" class="nav-parent" aria-haspopup="true" aria-expanded="false">
+            <span>BOCRA Tools</span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </a>
+          <ul class="nav-dropdown" role="menu">
+            <li role="none"><a href="https://registration.bocra.org.bw/" role="menuitem">ASMS-WebCP</a></li>
+            <li role="none"><a href="https://dqos.bocra.org.bw/" role="menuitem">QOS Monitoring</a></li>
+          </ul>
+        </div>
+
+        <a href="https://portal.bocrahackathon.site/login" class="nav-cta">Customer Portal</a>
+      </nav>
+
+      <button class="hamburger" id="mobileMenuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+    <a href="home.html" class="mobile-nav-link">Home</a>
+    <div class="mobile-nav-item">
+      <button class="mobile-nav-parent" aria-expanded="false">
+        <span>About</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <ul class="mobile-nav-dropdown">
+        <li><a href="About.html">About BOCRA</a></li>
+        <li><a href="Board.html">Board &amp; Management</a></li>
+        <li><a href="careers.html">Careers</a></li>
+      </ul>
+    </div>
+    <div class="mobile-nav-item">
+      <button class="mobile-nav-parent" aria-expanded="false">
+        <span>Publications</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+      </button>
+      <ul class="mobile-nav-dropdown">
+        <li><a href="documents.html">Documents</a></li>
+        
+        <li><a href="">Telecomms Statistics</a></li>
+      </ul>
+    </div>
+    <a href="Projects.html" class="mobile-nav-link">Projects</a>
+    <a href="contact.html" class="mobile-nav-link">Contact Us</a>
+    <a href="https://portal.bocrahackathon.site/login" class="mobile-nav-link nav-cta">Customer Portal</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+  <!-- == PAGE HERO == -->
+  <section class="page-hero" aria-labelledby="docsHeroHeading">
+    <div class="hero-flag" aria-hidden="true"></div>
+    <div class="container">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb">
+          <li><a href="home.html">Home</a></li>
+          <li aria-hidden="true" class="breadcrumb-sep">›</li>
+          <li><a href="#">Publications</a></li>
+          <li aria-hidden="true" class="breadcrumb-sep">›</li>
+          <li aria-current="page">Documents &amp; Legislation</li>
+        </ol>
+      </nav>
+      <h1 id="docsHeroHeading">Documents &amp; <em>Legislation</em></h1>
+      <p>Access BOCRA's official publications, regulatory frameworks, annual reports, guidelines and legislative instruments. All documents are freely available for download.</p>
+    </div>
+  </section>
+
+  <!-- == STATS BAR == -->
+  <div class="docs-stats-bar" aria-label="Document library statistics">
+    <div class="container">
+      <div class="docs-stats-inner">
+        <div class="docs-stat">
+          <span class="docs-stat-num" id="docsTotalCount">84</span>
+          <span class="docs-stat-label">Total Documents</span>
+        </div>
+        <div class="docs-stat-divider" aria-hidden="true"></div>
+        <div class="docs-stat">
+          <span class="docs-stat-num">6</span>
+          <span class="docs-stat-label">Document Categories</span>
+        </div>
+        <div class="docs-stat-divider" aria-hidden="true"></div>
+        <div class="docs-stat">
+          <span class="docs-stat-num">2026</span>
+          <span class="docs-stat-label">Latest Publication Year</span>
+        </div>
+        <div class="docs-stat-divider" aria-hidden="true"></div>
+        <div class="docs-stat">
+          <span class="docs-stat-num">Free</span>
+          <span class="docs-stat-label">Always Free to Download</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- == MAIN CONTENT == -->
+  <section class="docs-main-section" aria-labelledby="docsLibraryHeading">
+    <div class="container">
+      <div class="docs-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="docs-sidebar" aria-label="Filter documents">
+
+          <div class="docs-sidebar-card">
+            <h2 class="docs-sidebar-heading" id="docsLibraryHeading">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+              Filter Documents
+            </h2>
+
+            <!-- Search -->
+            <div class="docs-filter-group">
+              <label for="docsSearch" class="docs-filter-label">Search by keyword</label>
+              <div class="docs-search-wrap">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" id="docsSearch" placeholder="e.g. cybersecurity, annual report…" aria-label="Search documents by keyword" autocomplete="off" maxlength="100">
+              </div>
+            </div>
+
+            <!-- Category -->
+            <div class="docs-filter-group">
+              <p class="docs-filter-label" id="docsCatLabel">Document Group</p>
+              <div class="docs-cat-list" role="group" aria-labelledby="docsCatLabel">
+                <button class="docs-cat-btn active" data-cat="all" aria-pressed="true">
+                  <span class="docs-cat-icon docs-cat-icon--all" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                  </span>
+                  All Documents
+                  <span class="docs-cat-count" id="catCountAll">84</span>
+                </button>
+                <button class="docs-cat-btn" data-cat="legislation" aria-pressed="false">
+                  <span class="docs-cat-icon docs-cat-icon--legislation" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </span>
+                  Legislation &amp; Bills
+                  <span class="docs-cat-count" id="catCountLegislation">12</span>
+                </button>
+                <button class="docs-cat-btn" data-cat="guidelines" aria-pressed="false">
+                  <span class="docs-cat-icon docs-cat-icon--guidelines" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                  </span>
+                  Guidelines &amp; Policies
+                  <span class="docs-cat-count" id="catCountGuidelines">18</span>
+                </button>
+                <button class="docs-cat-btn" data-cat="reports" aria-pressed="false">
+                  <span class="docs-cat-icon docs-cat-icon--reports" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  </span>
+                  Annual Reports
+                  <span class="docs-cat-count" id="catCountReports">22</span>
+                </button>
+                <button class="docs-cat-btn" data-cat="consultation" aria-pressed="false">
+                  <span class="docs-cat-icon docs-cat-icon--consultation" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  </span>
+                  Consultation Papers
+                  <span class="docs-cat-count" id="catCountConsultation">14</span>
+                </button>
+                <button class="docs-cat-btn" data-cat="forms" aria-pressed="false">
+                  <span class="docs-cat-icon docs-cat-icon--forms" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                  </span>
+                  Forms &amp; Applications
+                  <span class="docs-cat-count" id="catCountForms">8</span>
+                </button>
+                <button class="docs-cat-btn" data-cat="statistics" aria-pressed="false">
+                  <span class="docs-cat-icon docs-cat-icon--statistics" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  </span>
+                  Statistics &amp; Research
+                  <span class="docs-cat-count" id="catCountStatistics">10</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Year filter -->
+            <div class="docs-filter-group">
+              <label for="docsYearFilter" class="docs-filter-label">Publication Year</label>
+              <select id="docsYearFilter" aria-label="Filter by year">
+                <option value="all">All Years</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+                <option value="2022">2022</option>
+                <option value="older">Before 2022</option>
+              </select>
+            </div>
+
+            <button class="docs-reset-btn" id="docsResetFilters" aria-label="Clear all filters">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.87"/></svg>
+              Clear All Filters
+            </button>
+          </div>
+
+          <!-- Quick links -->
+          <div class="docs-sidebar-card docs-sidebar-quicklinks">
+            <h3 class="docs-sidebar-heading">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+              Most Downloaded
+            </h3>
+            <ul class="docs-quicklink-list">
+              <li><a href="#">BOCRA 2025 Annual Report</a></li>
+              <li><a href="#">Digital Services Act, 2025</a></li>
+              <li><a href="#">Cybersecurity Act, 2025</a></li>
+              <li><a href="#">Consumer Protection Policy</a></li>
+              <li><a href="#">Know Your Customer (KYC) Form</a></li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- DOCUMENTS PANEL -->
+        <div class="docs-panel">
+
+          <!-- Toolbar -->
+          <div class="docs-toolbar">
+            <div class="docs-toolbar-left">
+              <p class="docs-results-count" id="docsResultsCount" aria-live="polite">
+                Showing <strong id="docsShownNum">20</strong> of <strong id="docsTotalNum">84</strong> documents
+              </p>
+            </div>
+            <div class="docs-toolbar-right">
+              <label for="docsSortSelect" class="sr-only">Sort documents</label>
+              <select id="docsSortSelect" class="docs-sort-select" aria-label="Sort documents">
+                <option value="newest">Newest First</option>
+                <option value="oldest">Oldest First</option>
+                <option value="az">A – Z</option>
+                <option value="za">Z – A</option>
+              </select>
+              <div class="docs-view-toggle" role="group" aria-label="Toggle view">
+                <button class="docs-view-btn active" id="viewGrid" aria-pressed="true" aria-label="Grid view">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                </button>
+                <button class="docs-view-btn" id="viewList" aria-pressed="false" aria-label="List view">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Document grid -->
+          <div class="docs-grid" id="docsGrid" role="list" aria-label="Documents list">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- No results -->
+          <div class="docs-no-results" id="docsNoResults" hidden aria-live="polite">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <h3>No documents found</h3>
+            <p>Try adjusting your search or filter criteria.</p>
+            <button class="btn-primary" id="docsNoResultsReset">Clear Filters</button>
+          </div>
+
+          <!-- Pagination -->
+          <nav class="docs-pagination" id="docsPagination" aria-label="Document pages">
+            <!-- Populated by JS -->
+          </nav>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- == FOOTER == -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-top">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-map" aria-label="BOCRA office location map">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=25.894%2C-24.670%2C25.944%2C-24.640&layer=mapnik&marker=-24.655%2C25.919"
+              title="BOCRA Office Location"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              sandbox="allow-scripts allow-same-origin">
+            </iframe>
+          </div>
+          <p>Regulating communications in the public interest — protecting consumers, enabling competition, and advancing connectivity for all in Botswana.</p>
+          <div class="social-row" aria-label="BOCRA social media">
+            <a href="#" class="social-link" aria-label="BOCRA on Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on X / Twitter" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on LinkedIn" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="BOCRA on YouTube" rel="noopener noreferrer" target="_blank">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <a href="About.html">About BOCRA</a>
+          <a href="Board.html">Board &amp; Management</a>
+          <a href="#">Mandate</a>
+          <a href="careers.html">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Regulation</h4>
+          <a href="#">Licensing</a>
+          <a href="#">Spectrum</a>
+          <a href="#">Type Approval</a>
+          <a href="#">Broadcasting</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="documents.html">Publications</a>
+          <a href="#">Consultations</a>
+          <a href="#">Legislation</a>
+          <a href="#">Tenders</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p class="footer-bottom-text">
+        &copy; 2026 Botswana Communications Regulatory Authority. | Reg. No. 2012/0000 All rights reserved. | Privacy Policy | Terms of Use
+      </p>
+    </div>
+  </div>
+</footer>
+
+<!-- AI Chatbot Widget -->
+<div class="chatbot-bubble" id="chatBubble" role="status" aria-live="polite">
+  <strong class="chatbot-title">BOCRA Assistant</strong>
+  <span>How can I help you today? Ask about licences, complaints, or any BOCRA service.</span>
+</div>
+<button class="chatbot-btn" id="chatBtn" aria-label="Open BOCRA AI Assistant" aria-expanded="false">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</button>
+
+<script src="main.js" defer></script>
+</body>
+</html>
